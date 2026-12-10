@@ -1,1 +1,8 @@
-{"start_frame": 15, "playback_speed": 1.5, "last_frame_hold_frames": 30}
+{
+  "start_frame": 15,
+  "playback_speed": 1.5,
+  "last_frame_hold_frames": 30,
+  "ic_pack_frames": 45,
+  "ic_frame_ms": 67,
+  "tc_frame_ms": 28
+}

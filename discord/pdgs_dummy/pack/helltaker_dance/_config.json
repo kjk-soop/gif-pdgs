@@ -26,5 +26,8 @@
   "last_frame_hold_frames": 0,
   "max_total_ms": 5000,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "ic_pack_frames": 12,
+  "ic_frame_ms": 67,
+  "tc_frame_ms": 18
 }
