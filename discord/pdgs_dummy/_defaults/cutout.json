@@ -1,0 +1,25 @@
+{
+  "values": {
+    "chroma_key_seed": [
+      0,
+      255,
+      255
+    ],
+    "chain_merge_edge_delta_e": 10.0,
+    "chain_merge_total_delta_e": 46.0,
+    "median_filter_passes": [
+      3,
+      3
+    ],
+    "alpha_matte_bleed_px": 3,
+    "edge_decontaminate": {
+      "channels": [
+        "g",
+        "b"
+      ],
+      "margin": 6,
+      "dark_max_g": 60
+    }
+  },
+  "note": "2026-10-08: tree background switched from green (#00FF00) to magenta (#FF00FF) - green_hue_r_margin/green_hue_b_margin (single-channel dominance) can't isolate magenta since both R and B are high there, not one channel dominant over both others (see s12_cutout.py channel_margin_mask docstring). Switched to chroma_key_seed BFS mode (background_mask()'s preferred mode per its docstring) seeded at pure magenta, default edge/total delta_e thresholds (3.0/40.0). median_filter_passes/alpha_matte_bleed_px carried over unchanged from the prior green-screen defaults. | 2026-10-08 (2nd fix): frame 094/064 kept their ENTIRE background (43K px) - pure #FF00FF barely exists in the video (2-4 px/frame at Lab dist ~10-12); the flat rendered bg is [206,11,216] at Lab dist ~18. BFS chain from the sparse near-seed specks to the main bg broke (single step ~7 > edge_delta_e 3.0). edge_delta_e 3->10 bridges it (total 40 already covered the bg) and total_delta_e 40->80 removes the visibly magenta silhouette fringe (blends at Lab dist 40-78). Safety verified numerically: mouth pink sits at Lab dist 96.6 from the seed (16.6 margin), pink-family pixels keyed-out = 0 across all 48 frames; nearest real character color otherwise >=96. All 48 in-range frames: residue >100px = 0 frames (previously 48/48). | 2026-10-08 (3rd fix): hand tip / silhouette edges still showed dark magenta-purple pixels - the key's anti-alias blend on the OPAQUE side of thin shapes (e.g. the arm line's rim pixels are dark magenta at the source's own scale; the 640->320 NEAREST subsample then lands on them). Added edge_decontaminate (s12_cutout.decontaminate_edge_colors): recolors OPAQUE pixels that are key-family (R and B both > G+25) AND dark (G<60) to the nearest non-family pixel's RGB, alpha untouched. PALE key-family pixels (G>=60) are real art - the hand dot has a baked-in pale highlight (persistent across all 48 frames) - and are deliberately kept. (margin 25->20->6: 13_brighten's x1.1 lift pushes borderline blends over ANY family margin AFTER the cutout has already run, so the margin sits far below it with headroom; dark_max_g<60 still keeps every pale art pixel - the hand-dot highlight, the mouth - untouched at every margin.) 4th fix: key frame background switched magenta (#FF00FF) -> cyan (#00FFFF) per user request (새 base 키프레임); chroma_key_seed and edge_decontaminate's channel family follow the new key (cyan family = g and b above r). 5th fix: cyan key validation - the cyan seed's Lab neighborhood collides with the character's own greens (olive hair dE~62, ivory face dE~58 from the seed), so the magenta-era total_delta_e 80.0 keyed the whole character fill out (interior holes ~180k px). Measured on real frames: background family sits at dE 30-40 from the seed with a thin tail to ~50, character fills start at ~58 -> total_delta_e lowered to 46 (edge stays 10). Verified over f017-f097: keyed-bg ~39-40% (matches the background's true share), 0 over-keyed character pixels (remaining small 'interior holes' are the real background gap between the nightcap and the head, 95% cyan-family source pixels), worst opaque cyan-family residue 12 px/frame, 0 after the decontaminate pass."
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "21_spatial-smooth",
+  "values": {
+    "spatial_window_size": 5,
+    "spatial_edge_delta_e": 2.0,
+    "spatial_total_delta_e": 7.0
+  },
+  "note": "Copied from output/discord/ksc/21_spatial-smooth/.run/defaults.json."
+}

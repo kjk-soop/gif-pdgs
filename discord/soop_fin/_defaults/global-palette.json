@@ -1,0 +1,8 @@
+{
+  "stage": "23_global-palette",
+  "values": {
+    "chain_merge_edge_delta_e": 0.5,
+    "chain_merge_total_delta_e": 1.5
+  },
+  "note": "Copied from output/discord/ksc/23_global-palette/.run/defaults.json."
+}

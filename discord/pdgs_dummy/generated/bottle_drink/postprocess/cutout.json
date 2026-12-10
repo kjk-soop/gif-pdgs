@@ -1,0 +1,23 @@
+{
+  "protect_colors": [
+    [
+      208,
+      250,
+      213
+    ],
+    [
+      169,
+      188,
+      166
+    ]
+  ],
+  "protect_colors_delta_e": 18,
+  "exact_background_colors": [
+    [
+      12,
+      190,
+      212
+    ]
+  ],
+  "art_max_delta_e": 20
+}

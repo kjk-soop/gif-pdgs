@@ -1,0 +1,26 @@
+{
+  "constraints": "Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF).",
+  "character_description": "Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Each arm ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin line, unfilled, background visible inside. No fingers, no palm, no filled hand shape. The arm line and the fist keep the same thin stroke width in every frame, never thicker, no blob.",
+  "note": "2026-10-27: transformation clip. First frame = base_cyan.png; hoodie -> Reimu outfit (red sleeveless miko dress, yellow ascot, red ribbon) with ohnusa/haraegushi. No last_frame. Replaces the still keyframe attempts under 01_key_frame/touhou_reimu. | retry per user: thinner stick, no hand/fist wording (arm line just ends at the stick).",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The character starts as in the first frame, wearing the grey hoodie, and keeps smiling with the open mouth throughout. In the first second a soft white flash of light wraps the body. In the next two seconds the grey hoodie transforms into the Hakurei Reimu shrine maiden outfit: a sleeveless red miko dress with a yellow ascot at the neck, and a huge red bow ribbon appears on top of the hair. The hair shape and the face do not change. In the last two seconds the right thin black line arm raises a ohnusa (haraegushi, a shrine purification wand): a very thin slender wooden stick, as thin as the arm line, topped with a bundle of white zigzag folded paper streamers (shide), and the stick stays upright beside the body. The arm line simply ends at the stick, with no hand, no fist, no loop. The video ends holding the finished outfit. Fixed shot, camera does not move.",
+  "prompt_suffix": "[Character] Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Arms are thin black lines with no hands. The arm line keeps the same thin stroke width in every frame, never thicker, no blob. Only the outfit changes: the hoodie becomes a sleeveless red miko dress with a yellow ascot and the head gains one huge red bow ribbon; hair shape, ear-fins, face and thin line arms stay unchanged. [Constraints] Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF). Keep subtitle-free, do not generate a watermark or logo.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/pdgs_dummy/generated/touhou_reimu_1/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

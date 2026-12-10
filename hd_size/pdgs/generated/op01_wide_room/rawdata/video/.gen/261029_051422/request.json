@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Wide establishing shot with one slow push-in. The plain white space fills in as a cozy dark gaming room at night with glowing monitors, shelves and purple and blue RGB light strips. Shot 1: the character sits in a gaming chair facing the camera, wearing a headset over the ear-fins, game light flickering on the face. Shot 2: a notification chimes, the character leans forward with wide sky-blue eyes, then grins and gives a small wave with one arm.",
+  "prompt_suffix": "[Character] A small chibi cartoon figure with olive-green hair, green webbed ear-fins on both sides of the head, sky-blue eyes, one small round front tooth, a gray hoodie and black pants. The character has no dots, moles or spots anywhere on the face or body. [Constraints] Keep only this single character in the frame. Keep it subtitle-free, do not generate a logo. The chibi art style, olive-green hair, green ear-fins, gray hoodie and black pants stay unchanged for the whole clip.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_chibi_16x9.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-10-29: Wide establishing shot, slow push-in, chair spin reveal. | 2026-10-29 v2: 16:9 keyframe base_16x9.png (768x432; v1 output was 960x960 because ratio follows keyframe); scene transform from cyan backdrop + flat 2D style stated (v1 op01 drifted 3D/back view, op02 kept cyan). | 2026-10-29 v4: white-bg keyframe base_16x9_white.png (transparent→white flatten), condensed _common suffix, byteplus 16:9. | 2026-10-29 v5: prompt rewritten from cyan to plain white background source. | 2026-10-29 v6: v5 kept a back-view chair spin; rewritten to hold the character facing the camera from the start so design stays readable. | 2026-10-29 v7: new chibi keyframe (frame 241 of op_stylemorph_zoom), platform byteplus, prompt rewritten to motion/scene change only."
+}

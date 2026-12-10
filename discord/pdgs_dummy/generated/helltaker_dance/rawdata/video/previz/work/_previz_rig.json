@@ -1,0 +1,9 @@
+{
+  "head_ratio": 0.8,
+  "arm_length": 0.3,
+  "leg_length": 0.27,
+  "body_width": 0.48,
+  "torso_scale_z": 0.75,
+  "arm_radius": 0.072,
+  "leg_radius": 0.108
+}

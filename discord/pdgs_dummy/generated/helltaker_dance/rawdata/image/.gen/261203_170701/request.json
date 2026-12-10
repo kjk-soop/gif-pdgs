@@ -1,0 +1,23 @@
+{
+  "prompt": "Redraw image 1 exactly in its flat vector game-sprite style, with its pose, tilted head, hip-swung body, closed curved-arc eyes with lashes, small smug smile, hands on hips, and identical tiny-body chibi proportions: huge head about two thirds of total height, very short stubby body and legs. Flat hard-edged vector shapes, no black outlines, no gradients, no sketchy lines. Replace the character with image 2's character: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, solid black pants. Do not copy image 1's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, centered with a small margin.",
+  "prompt_suffix": "",
+  "prompt_sent": "Redraw image 1 exactly in its flat vector game-sprite style, with its pose, tilted head, hip-swung body, closed curved-arc eyes with lashes, small smug smile, hands on hips, and identical tiny-body chibi proportions: huge head about two thirds of total height, very short stubby body and legs. Flat hard-edged vector shapes, no black outlines, no gradients, no sketchy lines. Replace the character with image 2's character: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, solid black pants. Do not copy image 1's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, centered with a small margin.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/pose.png",
+    "additional_reference_images": [
+      "output/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+      "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/style.png"
+    ],
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "v3: pose.png is the main ref (vector style, proportions); character design as second ref",
+  "created_at": "2026-12-03T17:07:01"
+}

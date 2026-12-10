@@ -1,0 +1,8 @@
+{
+  "stage": "22_frame-merge",
+  "values": {
+    "chain_merge_edge_delta_e": 0.5,
+    "chain_merge_total_delta_e": 1.5
+  },
+  "note": "Copied from output/discord/ksc/22_frame-merge/.run/defaults.json."
+}

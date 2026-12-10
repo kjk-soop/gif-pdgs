@@ -1,0 +1,25 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: with both hands staying on the hips, the waist and shoulders sway slowly to the character's left, head tilting along. Shot 2: the waist and shoulders sway smoothly to the right, mirroring the first sway. Shot 3: the sway returns to the starting pose so the end matches the start for a seamless loop. Only the waist and shoulders move; feet stay planted.",
+  "prompt_suffix": "[Character] Chibi character with a huge head, closed curved-arc eyes with lashes, small smile, olive-green hair, green ear-fins, gray hoodie, black pants, flat outline-free vector style. [Constraints] Keep only a single character in the frame, subtitle-free, no logo. Flat solid cyan background stays uniform; face and style do not change.",
+  "prompt_sent": "[Motion] Fixed shot, camera does not move. Shot 1: with both hands staying on the hips, the waist and shoulders sway slowly to the character's left, head tilting along. Shot 2: the waist and shoulders sway smoothly to the right, mirroring the first sway. Shot 3: the sway returns to the starting pose so the end matches the start for a seamless loop. Only the waist and shoulders move; feet stay planted. [Character] Chibi character with a huge head, closed curved-arc eyes with lashes, small smile, olive-green hair, green ear-fins, gray hoodie, black pants, flat outline-free vector style. [Constraints] Keep only a single character in the frame, subtitle-free, no logo. Flat solid cyan background stays uniform; face and style do not change.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/base.png",
+    "last_frame": "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/base.png",
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "loop: last_frame == keyframe",
+  "created_at": "2026-12-03T17:11:48"
+}

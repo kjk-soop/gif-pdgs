@@ -1,0 +1,15 @@
+{
+  "prompt": "[Motion] Slow pull-back from close-up to full body, fixed front view with no orbit. The character holds one continuous chain of poses: waves one arm, bends forward with hands on knees, turns once on the spot while keeping the face toward the camera, points one arm up, crouches, then jumps up into a big cheer. Only the character's drawing style swaps every 1.5 seconds in mid-pose: cute, cartoon, pixel art, Japanese manga, chibi, then cute again, with the white background untouched by every swap. The eyes are closed in the middle of the clip and open wide at the end, showing sky-blue eyes in the final pose.",
+  "prompt_suffix": "[Character] A small cartoon figure with olive-green hair, green webbed ear-fins on both sides of the head, sky-blue eyes, one small round front tooth, a gray hoodie and black pants. The character has no dots, moles or spots anywhere on the face or body. [Constraints] Keep only this single character in the frame. Keep it subtitle-free, do not generate a logo. The hair stays olive-green, the ear-fins stay green, the hoodie stays gray and the pants stay black in every art style. The background stays plain white from the first frame to the last, in every art style including pixel art. No backdrop, pattern, color wash, scenery or floor texture ever appears behind the character.",
+  "api_parameter": {
+    "platform": "openrouter",
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 10,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_16x9_white.png",
+    "last_frame": null
+  },
+  "note": "2026-10-29: user request - style-morph zoom-out from the white headshot keyframe; white bg held; style cycles flat->watercolor->chibi->anime->flat; platform openrouter (style holder). | 2026-10-29 v2: faster style transitions (1 per second); character/constraints condensed to hoodie+ear-fins+hair color+tooth only. | 2026-10-29 v3: black pants added; more style variety requested; unrelated-character ban + 'same character recognizable' rule; pose/expression freed. | 2026-10-29 v4: per user - duration 10s, faster style changes (2 per 3s), 6+ styles on the character only, continuous flowing pose chain. | 2026-10-29 v5: prompt = motion/style transitions only; suffix = persisting facts only; duration/ratio/resolution stay config fields. | 2026-10-29 v6: styles limited to cute/cartoon/pixel/manga/chibi (no black-and-white), faster 1s swaps, character no-dots rule. | 2026-10-29 v7: varied pose chain, no orbit, locked design colors, sky-blue eyes open at the end. | 2026-10-29 v8: background lock in constraints + motion; spin keeps face to camera."
+}

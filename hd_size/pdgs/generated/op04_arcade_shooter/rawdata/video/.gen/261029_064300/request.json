@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Fixed shot of an arcade hall. The character stands at an arcade cabinet playing a vertical flying shooting game. On the control panel the joystick sits on the left and the buttons sit on the right. Shot 1: the left hand pushes the joystick, the right hand taps the buttons, the body leans left and right to dodge. Shot 2: the screen flashes as a boss falls, and the character thrusts a fist up with a big grin.",
+  "prompt_suffix": "[Character] A small chibi cartoon figure with olive-green hair, sky-blue eyes, one small round front tooth, a gray hoodie and black pants. The character has no ears; green webbed ear-fins sit on both sides of the head instead. The character has no dots, moles or spots anywhere on the face or body. [Constraints] Keep only this single character in the frame. No text, letters, numbers, subtitles or logos appear anywhere in the frame. The chibi art style, olive-green hair, green ear-fins, gray hoodie and black pants stay unchanged for the whole clip.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_chibi_16x9.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 7,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-10-29: new scene item, 7s, chibi keyframe; motion/scene only in prompt. | 2026-10-29 v2: no-text constraint, ear-fin wording, per-item scene fixes (joystick left/buttons right; emoji chat + keyboard play; green visor cyberpunk ride; keyboard air guitar under spotlight)."
+}

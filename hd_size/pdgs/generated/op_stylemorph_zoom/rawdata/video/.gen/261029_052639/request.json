@@ -1,0 +1,15 @@
+{
+  "prompt": "[Motion] The camera pulls back slowly through the whole clip, from close-up to a wider full-body framing, and stops there. While zooming out, the drawing style morphs quickly through different styles, one distinct style per second: flat thick-line cartoon, soft watercolor sketch, crisp thin-line anime, pastel chibi, back to flat thick-line cartoon. Only the rendering and small pose changes; the kept features above stay recognizable in each style. Flowing fast morphs, no cuts.",
+  "prompt_suffix": "[Character] Character: a small flat cartoon figure in a gray hoodie, with olive-green hair, green webbed ear-fins on both sides of the head, and one small round front tooth in the mouth. [Constraints] Constraints: Change the drawing style rapidly, one distinct style every second. The gray hoodie, the olive-green hair, the green webbed ear-fins and the one small front tooth stay visible in every style. The background stays plain pure white edge to edge in every style, with no frame border and no extra background colors. All other details are free to change with the style.",
+  "api_parameter": {
+    "platform": "openrouter",
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_16x9_white.png",
+    "last_frame": null
+  },
+  "note": "2026-10-29: user request - style-morph zoom-out from the white headshot keyframe; white bg held; style cycles flat->watercolor->chibi->anime->flat; platform openrouter (style holder). | 2026-10-29 v2: faster style transitions (1 per second); character/constraints condensed to hoodie+ear-fins+hair color+tooth only."
+}

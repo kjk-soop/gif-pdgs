@@ -1,0 +1,10 @@
+{
+  "chroma_key_seed": [175, 16, 180],
+  "chain_merge_edge_delta_e": 6.0,
+  "chain_merge_total_delta_e": 75.0,
+  "border_only_background": true,
+  "median_filter_passes": [3, 3],
+  "alpha_matte_bleed_px": 3,
+  "input_dir": "frame",
+  "note": "darkened magenta bg (170,16,176) plus pink-white light rays; widened per user request"
+}

@@ -1,0 +1,23 @@
+{
+  "prompt": "Redraw image 1 exactly in its flat vector game-sprite style, with its pose, tilted head, hip-swung body, closed curved-arc eyes with lashes, small smug smile, hands on hips, and identical tiny-body chibi proportions: huge head about two thirds of total height, very short stubby body and legs. Completely outline-free: shapes are separated only by flat color tone differences (lighter and darker shades), absolutely no black or dark contour lines around hair, face, ear-fins, hoodie, hands or pants; only the eyes, lashes and mouth are dark marks. No gradients. Replace the character with image 2's character: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, solid black pants filled as a dark shape. Do not copy image 1's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, whole character centered with a clear margin on all sides, nothing cropped.",
+  "prompt_suffix": "",
+  "prompt_sent": "Redraw image 1 exactly in its flat vector game-sprite style, with its pose, tilted head, hip-swung body, closed curved-arc eyes with lashes, small smug smile, hands on hips, and identical tiny-body chibi proportions: huge head about two thirds of total height, very short stubby body and legs. Completely outline-free: shapes are separated only by flat color tone differences (lighter and darker shades), absolutely no black or dark contour lines around hair, face, ear-fins, hoodie, hands or pants; only the eyes, lashes and mouth are dark marks. No gradients. Replace the character with image 2's character: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, solid black pants filled as a dark shape. Do not copy image 1's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, whole character centered with a clear margin on all sides, nothing cropped.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/pose.png",
+    "additional_reference_images": [
+      "output/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+      "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/style.png"
+    ],
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "v4: outline-free, tone-only shading, margin",
+  "created_at": "2026-12-03T17:07:42"
+}

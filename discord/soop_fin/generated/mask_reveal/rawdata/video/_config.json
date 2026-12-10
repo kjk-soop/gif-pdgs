@@ -1,0 +1,25 @@
+{
+  "constraints": "Static camera, same proportions and framing, no body distortion. Keep only the one character in frame, subtitle-free. Flat vivid magenta chroma-key background (#FF00FF) stays uniform throughout. No sparkles or particles outside the face glow.",
+  "character_description": "Chibi character with green hair, teal-green eyes, green webbed fins instead of ears on both sides, white lab coat over a teal shirt, thick black outlines, flat cel shading.",
+  "note": "soop_fin mask_reveal: light leak from first pull, hair/fin color locked to first frame, background stays magenta",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: the character holds still wearing the white mask fitted over the whole face, one hand gripping its lower edge. Shot 2: the hand begins pulling the mask away from the face, and from that first moment bright white light leaks out through the gap and the eye holes, growing stronger as the mask slides down and out of frame. Shot 3: the instant the mask leaves, the face flashes into intense pure white light, held for a long moment, then fading slowly; the glow stays around the head and the magenta background stays magenta. Shot 4: the light clears and the face appears, eyes open, the mouth slowly curling into a natural, relaxed sly smile, settling into the pose of the last frame.",
+  "prompt_suffix": "[Character] Chibi character whose hair color and webbed fin color stay exactly the same as the first frame in every frame, never lighter, darker or shifted, white lab coat over a teal shirt, thick black outlines, flat cel shading. [Constraints] Static camera, same proportions and framing, no body distortion. Keep only one character in frame, subtitle-free. Flat vivid magenta chroma-key background (#FF00FF) stays uniform throughout, the glow stays on the face only.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/soop_fin/generated/mask_reveal/rawdata/image/base.png",
+    "last_frame": "output/discord/soop_fin/00_resource/01_key_frame/base.png",
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

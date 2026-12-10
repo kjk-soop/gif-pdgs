@@ -1,0 +1,7 @@
+{
+  "stage": "20_resize",
+  "values": {
+    "resize_size": 320
+  },
+  "note": "640->320, NEAREST. Copied from output/discord/ksc/20_resize/.run/defaults.json."
+}

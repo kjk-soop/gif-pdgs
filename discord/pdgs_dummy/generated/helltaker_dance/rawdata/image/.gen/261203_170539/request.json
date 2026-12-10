@@ -1,0 +1,23 @@
+{
+  "prompt": "Single full-body chibi: the image 1 character copying the pose and face of image 3 exactly: both hands on hips, hips swung to one side, body tilted, head tilted, standing in place; eyes closed as two downward-curved arcs, small smug closed-mouth smile. Art style of image 2: tiny chibi proportions, thin outlines, flat colors. Keep image 1 design: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, but with solid black pants. Do not copy the image 3 character's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, centered with a small margin.",
+  "prompt_suffix": "",
+  "prompt_sent": "Single full-body chibi: the image 1 character copying the pose and face of image 3 exactly: both hands on hips, hips swung to one side, body tilted, head tilted, standing in place; eyes closed as two downward-curved arcs, small smug closed-mouth smile. Art style of image 2: tiny chibi proportions, thin outlines, flat colors. Keep image 1 design: messy olive-green hair, green webbed ear-fins, pale ivory face, gray hoodie, but with solid black pants. Do not copy the image 3 character's white hair, horns, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, centered with a small margin.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+    "additional_reference_images": [
+      "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/style.png",
+      "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/pose.png"
+    ],
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "v2: hands-on-hips pose + closed-eye smile from pose.png, black pants (v1 walking kept in .gen/261203_170229)",
+  "created_at": "2026-12-03T17:05:39"
+}

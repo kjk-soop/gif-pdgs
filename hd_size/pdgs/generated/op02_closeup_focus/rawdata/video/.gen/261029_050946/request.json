@@ -1,0 +1,15 @@
+{
+  "prompt": "[Motion] Flat 2D cartoon style, the same thick line art as the first frame. Fixed close-up shot, the camera does not move. The plain white space around the character fills in as a cozy dark gaming room at night with glowing monitors and purple and blue RGB light strips, drawn in the same flat 2D cartoon style. The character wears a headset over the ear-fins, and colorful game light flickers gently across the face. The two eye dots stay exactly two dots; when the eyes narrow with delight they become two simple closed arc lines with no extra dots or eyebrow marks. The mouth stays one round pink shape with the one small front tooth, opening wider for a happy shout. The head bobs gently forward once. One thin arm rises into frame with a tiny hollow loop fist and gives a short victory shake. Small sparkles pop in the background. Smooth anime opening pacing.",
+  "prompt_suffix": "[Character] Round pale ivory face. Messy olive-green hair in one fixed spiky silhouette. Darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow, one thin curved line - the right forehead always bare. Exactly two small round black dots, both eyes, nothing else. The lower-left dot stays alone: no larger oval eye, no extra dot. No nose under any circumstance - bare skin between eyes and mouth. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of constant width, ending in a tiny hollow loop curl that stays unfilled and unfused. Same thin stroke width in every frame. [Constraints] Starting from the first frame and keep the character exactly, same proportions and flat 2D cartoon style. Colors stay as bright and saturated as the first frame. Background whitespace is transparent and free to change into any other flat 2D scene. Keep it subtitle-free, do not generate a logo.",
+  "api_parameter": {
+    "platform": "openrouter",
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_16x9_white.png",
+    "last_frame": null
+  },
+  "note": "2026-10-29: Fixed close-up, gameplay tension to victory shout. | 2026-10-29 v2: 16:9 keyframe base_16x9.png (768x432; v1 output was 960x960 because ratio follows keyframe); scene transform from cyan backdrop + flat 2D style stated (v1 op01 drifted 3D/back view, op02 kept cyan). | 2026-10-29 v3: platform byteplus (dreamina-seedance-2-0-mini, only key in .env); ratio 16:9; background change to gaming room; style kept per user (op02 v1 kept style best). | 2026-10-29 v4: white-bg keyframe base_16x9_white.png (transparent→white flatten), condensed _common suffix, byteplus 16:9. | 2026-10-29 v5: prompt rewritten to reference plain white background instead of cyan. | 2026-10-29 v6: platform back to openrouter (source of the style user locked via _tries/video_001), keyframe base_16x9_white.png, prompt rewritten to white-bg source."
+}

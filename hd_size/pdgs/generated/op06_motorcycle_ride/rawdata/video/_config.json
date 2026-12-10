@@ -1,0 +1,26 @@
+{
+  "constraints": "Keep only this single character in the frame. No text, letters, numbers, subtitles or logos appear anywhere in the frame. The chibi art style, olive-green hair, green ear-fins, gray hoodie and black pants stay unchanged for the whole clip.",
+  "character_description": "A small chibi cartoon figure with olive-green hair, sky-blue eyes, one small round front tooth, a gray hoodie and black pants. The character has no ears; green webbed ear-fins sit on both sides of the head instead. The character has no dots, moles or spots anywhere on the face or body.",
+  "note": "2026-10-29: new scene item, 7s, chibi keyframe; motion/scene only in prompt. | 2026-10-29 v2: no-text constraint, ear-fin wording, per-item scene fixes (joystick left/buttons right; emoji chat + keyboard play; green visor cyberpunk ride; keyboard air guitar under spotlight).",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] Tracking shot moving alongside the character. The character wears a black leather jacket, gloves and a full helmet whose visor is a solid green glass, so only the eyes show through it, and rides a sleek motorcycle through a neon cyberpunk city street at night. Shot 1: both gloved hands grip the handlebars, the body leans low and the bike speeds forward. Shot 2: neon signs streak past in the rain, the bike weaves through the lights, and the character raises one gloved fist.",
+  "prompt_suffix": "[Character] A small chibi cartoon figure with olive-green hair, sky-blue eyes, one small round front tooth, a gray hoodie and black pants. The character has no ears; green webbed ear-fins sit on both sides of the head instead. The character has no dots, moles or spots anywhere on the face or body. [Constraints] Keep only this single character in the frame. No text, letters, numbers, subtitles or logos appear anywhere in the frame. The chibi art style, olive-green hair, green ear-fins, gray hoodie and black pants stay unchanged for the whole clip.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/hd_size/pdgs/generated/op06_motorcycle_ride/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 7,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

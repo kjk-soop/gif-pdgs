@@ -1,0 +1,10 @@
+{
+  "stage": "24_indexed-palette",
+  "values": {
+    "target_colors": 255,
+    "sqrt_weighted": false,
+    "tie_margin": 2.0,
+    "min_neighbor_agree": 2
+  },
+  "note": "Copied from output/discord/ksc/24_indexed-palette/.run/defaults.json."
+}

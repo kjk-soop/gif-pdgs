@@ -1,0 +1,19 @@
+{
+  "prompt": "Round pale ivory face. Messy olive-green hair in one fixed spiky silhouette. Darker green webbed ear-fins on both sides instead of ears. Only one thin curved eyebrow on the left side - the right forehead always bare. Exactly two small round black dots, the eyes, nothing else - one slightly higher on the right, one slightly lower on the left. No nose, bare skin between eyes and mouth. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of constant width ending in a tiny hollow loop curl, drawn with the same thin line. Thick black outline flat 2D cartoon style with flat colors, the exact same character art as the reference. Plain white background edge to edge. Full body standing pose facing the camera with both thin arm line endings curled down at the sides and head tilted very slightly, centered in the frame with a small margin on all sides. Gray hoodie worn over the body with small drawstrings hanging, and plain black pants on the legs. Same framing, margins, and plain white background exactly as requested.",
+  "reference_image_note": "2026-10-29: reference = pdgs_dummy base_cyan.png (via first param), used to keep design while generalizing to full body streamer wear.",
+  "max_dimension": 1024,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/music_video/00_resource/01_key_frame/base_16x9_white.png",
+    "additional_reference_images": null,
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-10-29: candidate 5/5 prompt variation. | 2026-10-29: reference switched to base_16x9_white.png (base.png was consumed as candidate_1)."
+}

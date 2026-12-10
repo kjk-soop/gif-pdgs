@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] The character starts as in the first frame and keeps smiling with the open mouth throughout. In the first second a thin black line arm slips out of the cape opening on the right side of the image and rises beside the right side of the face, curving like a stick-figure arm. The arm line ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin black line and unfilled. From the fist two short thin straight lines of the same thickness spread out in a V. In the next second the lower eye on the left side of the image closes into a small > shape of two short black lines, a cheerful wink, while the higher right eye stays an open round dot. In the last three seconds the arm holds the V beside the right eye and stays still; the > wink stays visible. The small dot at the lower left of the face is the left eye and stays alone, no larger oval eye or extra dot appears above it, and both eyes keep their first-frame size. The ribbon, white fur collar and red cape stay in place, head and face keep the same size and position. Fixed shot, camera does not move.",
+  "prompt_suffix": "[Character] Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. During the wink the lower left-side eye becomes a small > of two short black lines. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Each arm ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin line, unfilled, background visible inside. No fingers, no palm, no filled hand shape. The arm line and the fist keep the same thin stroke width in every frame, never thicker, no blob. [Constraints] Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/pdgs_dummy/00_resource/01_key_frame/red_top_ribbon/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "adaptive",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-10-11: new BytePlus motion on keyframe red_top_ribbon/base.png (red cape, white fur collar, ribbon): left line arm rises with a Y-fork V, right (eyebrow-side) eye winks as >, V moves to the left temple. Earlier clips failed with a skin-colored/white V hand, enlarged eyes with a stray extra dot, and wink and V on the same side. Fixes: arm = one thin line ending in a Y fork (no 'peace sign' wording), eye size pinned, arm opposite the winking eye. prompt_suffix = _common.json with hoodie clause -> cape/ribbon plus a wink exception. camera_fixed=true replaces camera wording. Older clips are in _tries/. Not regenerated since this condensing; not packed, waiting for user review. | 2026-10-11: suffix rebuilt from the new shorter _common.json (cape/ribbon clause dropped - prompt names them) + wink exception; constraints gain 'Do not change the character's design.' Regenerated. | 2026-10-11: BytePlus rejected camera_fixed for dreamina-seedance-2-0-mini i2v (400 InvalidParameter, 'must be empty'); camera_fixed back to null and 'Fixed shot, camera does not move.' restored at the end of prompt. | 2026-10-11: suffix arm clause gains the same 'never thicker, no blob' sentence as _common.json. Not regenerated. | 2026-10-12: per user reference image (thin line arm ending in a tiny curl = fist): hand described as a small hollow loop with a two-line V from it; wink moved to the lower LEFT eye and arm/V to the RIGHT side (user's latest spec, opposite sides). Regenerated. | 2026-10-12: eye fix in prompt+suffix (fist clip still grew a big oval eye above the left dot from frame 6). Regenerated."
+}

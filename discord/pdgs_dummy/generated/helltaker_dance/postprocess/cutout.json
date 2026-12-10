@@ -1,0 +1,18 @@
+{
+  "exact_background_colors": [
+    [
+      0,
+      202,
+      239
+    ]
+  ],
+  "remove_white_hands": {
+    "min_channel": 200,
+    "max_spread": 40,
+    "min_area": 8,
+    "min_centroid_y": 420,
+    "grow_px": 2,
+    "max_area": 400
+  },
+  "note": "pose uses scripts/remove_white_hands.py - run it on rawdata/video/.frame BEFORE postprocess."
+}

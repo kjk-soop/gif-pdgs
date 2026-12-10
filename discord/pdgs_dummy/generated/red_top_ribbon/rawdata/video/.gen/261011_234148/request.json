@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] The character starts as in the first frame and keeps smiling with the open mouth throughout. In the first second the thin black line arm slips out of the cape opening on the left side of the image and rises beside the face; its end forks into two short thin lines in a Y shape, the V sign, lines only with nothing attached. In the next second the higher eye on the right side, next to the eyebrow, closes into a small > shape of two short black lines, a cheerful wink, while the lower left eye stays an open round dot. In the last three seconds the arm brings the V up beside the left temple, next to the open left eye, and holds still; the > wink stays visible. Both eyes keep their first-frame size, no extra dot. The ribbon, white fur collar and red cape stay in place, head and face keep the same size and position. Fixed shot, camera does not move.",
+  "prompt_suffix": "[Character] Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. During the wink the higher right-side eye becomes a small > of two short black lines. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness that just ends - no hand, no fingers, no palm, nothing attached to the tip. [Constraints] Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/pdgs_dummy/00_resource/01_key_frame/red_top_ribbon/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "adaptive",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-10-11: new BytePlus motion on keyframe red_top_ribbon/base.png (red cape, white fur collar, ribbon): left line arm rises with a Y-fork V, right (eyebrow-side) eye winks as >, V moves to the left temple. Earlier clips failed with a skin-colored/white V hand, enlarged eyes with a stray extra dot, and wink and V on the same side. Fixes: arm = one thin line ending in a Y fork (no 'peace sign' wording), eye size pinned, arm opposite the winking eye. prompt_suffix = _common.json with hoodie clause -> cape/ribbon plus a wink exception. camera_fixed=true replaces camera wording. Older clips are in _tries/. Not regenerated since this condensing; not packed, waiting for user review. | 2026-10-11: suffix rebuilt from the new shorter _common.json (cape/ribbon clause dropped - prompt names them) + wink exception; constraints gain 'Do not change the character's design.' Regenerated. | 2026-10-11: BytePlus rejected camera_fixed for dreamina-seedance-2-0-mini i2v (400 InvalidParameter, 'must be empty'); camera_fixed back to null and 'Fixed shot, camera does not move.' restored at the end of prompt."
+}

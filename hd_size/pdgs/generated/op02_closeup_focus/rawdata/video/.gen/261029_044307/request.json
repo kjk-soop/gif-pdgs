@@ -1,0 +1,15 @@
+{
+  "prompt": "[Motion] Flat 2D cartoon style throughout. Fixed close-up shot, the camera does not move. The flat cyan background transforms into a dark gaming room with glowing monitors and purple and blue RGB light behind the character. The character wears a headset over the ear-fins, and colorful game light flickers across the face. The two eye dots stay open and focused, shifting slightly as if following fast action on a screen. The mouth is a small round shape at first. A tense beat passes, then the mouth opens wide into a delighted shout of triumph. The head bobs forward once. One long thin arm rises into frame with a small hollow loop fist and gives a short victory shake. Sparkles and light streaks pop in the background. Dramatic anime opening lighting.",
+  "prompt_suffix": "[Character] Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Each arm ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin line, unfilled, background visible inside. No fingers, no palm, no filled hand shape. The arm line and the fist keep the same thin stroke width in every frame, never thicker, no blob. [Constraints] Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. The character stays in the same flat 2D cartoon style as the first frame. The background and setting are free to change to fit the shot. The frame contains no text, subtitles, logos or watermark.",
+  "api_parameter": {
+    "platform": "openrouter",
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "keyframe": "output/music_video/00_resource/01_key_frame/base_16x9.png",
+    "last_frame": null
+  },
+  "note": "2026-10-29: Fixed close-up, gameplay tension to victory shout. | 2026-10-29 v2: 16:9 keyframe base_16x9.png (768x432; v1 output was 960x960 because ratio follows keyframe); scene transform from cyan backdrop + flat 2D style stated (v1 op01 drifted 3D/back view, op02 kept cyan)."
+}

@@ -1,0 +1,15 @@
+{
+  "chroma_key_seed": [
+    255,
+    0,
+    255
+  ],
+  "edge_decontaminate": {
+    "channels": [
+      "r",
+      "b"
+    ],
+    "margin": 6,
+    "dark_max_g": 60
+  }
+}

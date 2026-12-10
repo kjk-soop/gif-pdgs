@@ -1,0 +1,26 @@
+{
+  "constraints": "Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF).",
+  "character_description": "Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Each arm ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin line, unfilled, background visible inside. No fingers, no palm, no filled hand shape. The arm line and the fist keep the same thin stroke width in every frame, never thicker, no blob.",
+  "note": "2026-11-06: arms crossed + disgusted frown + slow head shake (user request: '팔짱을 끼고, 인상을 쓰고 벌레를 보는듯한 표정으로 절레절레'), 5 s, 480p (minimum), keyframe base_cyan.png. | Regen 2: take 1 grew a right eyebrow and slanted-line eyes in the last second; prompt adds dot-eyes / bare right forehead. | Regen 3 (user: frown mouth too big, keep design): mouth = tiny downturned line; only arms/eyebrow/mouth/head move. | Regen 4: take 3 drew a bug, filled hands, half-lidded eyes, 3/4 head turn, stop-go timing; prompt drops 'bug', adds no hands, constant speed, slow front-facing shake twice.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] Fixed shot, smooth constant-speed motion, no pauses. Shot 1: both line arms fold across the chest. Shot 2: the left eyebrow lowers into a frown; the mouth shrinks into a tiny downturned line; the dot eyes look down in disgust. Shot 3: the head slowly shakes left and right twice, staying front-facing. Arms have no hands; eyes stay open dots.",
+  "prompt_suffix": "[Character] Character keeps its exact design: round pale ivory face; messy olive-green hair in one fixed spiky silhouette that never changes; darker green webbed ear-fins on both sides instead of ears. Only the left eyebrow exists, one curved line - the right forehead stays bare in every expression. Exactly two small round black dots on the face, both are the eyes, nothing else. The small dot at the lower left of the face is the left eye and stays alone: no larger oval eye and no extra dot is ever drawn above or beside it. No nose in any expression - the skin between eyes and mouth stays bare, no dot or mark, whatever shape the eyes or mouth make. Mouth is an open round pink shape with one small round front tooth. Arms are one long thin black curved line of uniform thickness. Each arm ends in a tiny hollow loop, the fist: a small curl about twice the line width, drawn with the same thin line, unfilled, background visible inside. No fingers, no palm, no filled hand shape. The arm line and the fist keep the same thin stroke width in every frame, never thicker, no blob. [Constraints] Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid cyan chroma-key background (#00FFFF).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/pdgs_dummy/generated/arms_crossed_disgust/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

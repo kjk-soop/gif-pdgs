@@ -1,0 +1,22 @@
+{
+  "prompt": "Single full-body chibi character: the image 1 character walking, mid-stride, facing front-right, drawn in the exact art style of image 2: tiny chibi proportions, thin dark outlines, flat cel colors, simple dot face. Keep image 1 design: messy olive-green hair, green webbed ear-fins, pale ivory round face, gray hoodie. Do not copy image 2's white hair, spiky halo, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, character centered with a small margin.",
+  "prompt_suffix": "",
+  "prompt_sent": "Single full-body chibi character: the image 1 character walking, mid-stride, facing front-right, drawn in the exact art style of image 2: tiny chibi proportions, thin dark outlines, flat cel colors, simple dot face. Keep image 1 design: messy olive-green hair, green webbed ear-fins, pale ivory round face, gray hoodie. Do not copy image 2's white hair, spiky halo, suit or tail. Flat solid pure cyan #00FFFF background edge to edge, character centered with a small margin.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+    "additional_reference_images": [
+      "output/discord/pdgs_dummy/generated/helltaker_key/rawdata/image/ref/style.png"
+    ],
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "",
+  "created_at": "2026-12-03T17:02:29"
+}

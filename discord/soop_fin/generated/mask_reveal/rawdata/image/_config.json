@@ -1,0 +1,21 @@
+{
+  "prompt": "The reference character wearing the white mask fitted exactly over his face from below the bangs to the chin. The green bangs hang in front of the mask and stay fully visible, drawn on top of the mask's upper edge; the mask never covers the hair. Eye holes at the eye positions, green eye patches and small green question marks like the mask in the first image, the mask's lower tip reaching the chin with no skin visible below it. Same front-facing head, same hair, both green webbed fins visible, white lab coat over teal shirt, hands not visible. Same chibi style, thick black outlines, flat cel shading. Flat vivid magenta chroma-key background (#FF00FF) edge to edge, no other objects.",
+  "reference_image_note": "ref/character.png = user-supplied character (green hair, webbed ear-fins, teal eyes, white lab coat, holding a white mask); start pose = mask worn over the face",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/soop_fin/00_resource/01_key_frame/ref/character.png",
+    "additional_reference_images": null,
+    "size": "1024x1024",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null,
+    "composition_image": "output/discord/soop_fin/00_resource/01_key_frame/guide/fit_guide.png",
+    "previz_prefix": "The last reference image is a placement guide only: keep the head, hair, fins, body and the mask's position and size as in the guide, but redraw the crude white mask as a polished mask in the style of the first image; the bangs must lie in front of the mask's top edge, never covered by it."
+  },
+  "note": "soop_fin keyframe v7: bangs in front of mask"
+}
