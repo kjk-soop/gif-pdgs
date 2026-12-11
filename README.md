@@ -5,16 +5,16 @@
 ### 색상 방식
 | 방식 | 용량 | 화질 | 설명 |
 |---|---|---|---|
-| **ic** (indexed color) | ⬇️ 작음 | ⬇️ 낮음 | 팔레트 색상으로 줄인 방식. 같은 크기에서 tc의 약 1/3 용량 |
-| **tc** (true color) | ⬆️ 큼 | ⬆️ 높음 | 양자화 전 원본 색상을 그대로 쓰는 방식 |
+| **ic** (indexed color) | ⬇️ 작음 | ⬇️ 낮음 | 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량임 |
+| **tc** (true color) | ⬆️ 큼 | ⬆️ 높음 | 양자화 전 원본 색상을 그대로 쓰는 방식임 |
 
 ### 파일 종류
 | 파일 | 용도 |
 |---|---|
-| `128_ic.webp` | 이모지용 |
-| `240_ic.png` | 디스코드 스티커용 (APNG). 512 KB를 넘으면 프레임을 버리는 대신 8 px씩(240, 232, …) 줄이며, 파일명의 크기는 실제 크기 |
-| `320_ic.webp` | 원본 사이즈 ic |
-| `320_tc.webp` | 원본 사이즈 tc |
+| `128_ic.webp` | 이모지용임 |
+| `240_ic.png` | 디스코드 스티커용 (APNG). (512 KB 제한) |
+| `320_ic.webp` | 원본 사이즈 ic임 |
+| `320_tc.webp` | 원본 사이즈 tc임 |
 
 ### 파일명
 ```
@@ -23,24 +23,20 @@
 ```
 | 항목 | 예 | 뜻 |
 |---|---|---|
-| 이름 | `apologize` | 포즈 이름 |
-| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간 |
-| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수 (ic와 tc는 서로 다를 수 있음) |
-| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초). 0.087 = 87ms |
-| 이미지 크기 | `320` | px |
+| 이름 | `apologize` | 포즈 이름임 |
+| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간임 |
+| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수임 (ic와 tc는 서로 다를 수 있음) |
+| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초)임. 0.087 = 87ms |
+| 이미지 크기 | `320` | px임 |
 | 색상 방식 | `ic` / `tc` | 위 표 참고 |
 
-폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값입니다.
-
-## 320 미리보기
-
-포즈마다 320 ic를 대표 이미지로 보여 주고, ic가 없으면 320 tc를 보여 줍니다. 클릭하면 해당 팩킹 폴더로 이동합니다.
+폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값임.
 
 ## discord/pdgs
 
 |   |   |   |
 |---|---|---|
-| <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |   |
+| <a href="discord/pdgs/pack/84_worship"><img src="discord/pdgs/pack/84_worship/84_worship_004-079_60_0.065_320_ic.webp" width="160" alt="84_worship"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
 
 ## discord/pdgs_dummy
 
@@ -49,3 +45,10 @@
 | <a href="discord/pdgs_dummy/pack/arms_crossed_disgust"><img src="discord/pdgs_dummy/pack/arms_crossed_disgust/arms_crossed_disgust_084-114_31_0.052_320_ic.webp" width="160" alt="arms_crossed_disgust"></a> | <a href="discord/pdgs_dummy/pack/bottle_drink"><img src="discord/pdgs_dummy/pack/bottle_drink/bottle_drink_003-097_77_0.064_320_ic.webp" width="160" alt="bottle_drink"></a> | <a href="discord/pdgs_dummy/pack/helltaker_dance"><img src="discord/pdgs_dummy/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="160" alt="helltaker_dance"></a> |
 | <a href="discord/pdgs_dummy/pack/pajama_goodnight"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_73_0.067_320_ic.webp" width="160" alt="pajama_goodnight"></a> | <a href="discord/pdgs_dummy/pack/point_laugh"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_ic.webp" width="160" alt="point_laugh"></a> | <a href="discord/pdgs_dummy/pack/popcorn_sunglasses"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_ic.webp" width="160" alt="popcorn_sunglasses"></a> |
 | <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon"></a> | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop"></a> | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.024_320_ic.webp" width="160" alt="touhou_reimu_combined"></a> |
+
+## hd_size/pdgs
+
+|   |   |   |
+|---|---|---|
+| <a href="hd_size/pdgs/pack/op01_wide_room"><img src="hd_size/pdgs/pack/op01_wide_room/op01_wide_room_019-121_103_0.041_640x360_raw.webp" width="160" alt="op01_wide_room"></a> | <a href="hd_size/pdgs/pack/op02_closeup_focus"><img src="hd_size/pdgs/pack/op02_closeup_focus/op02_closeup_focus_035-121_87_0.041_640x360_raw.webp" width="160" alt="op02_closeup_focus"></a> | <a href="hd_size/pdgs/pack/op03_lowangle_hero"><img src="hd_size/pdgs/pack/op03_lowangle_hero/op03_lowangle_hero_008-121_114_0.041_640x360_raw.webp" width="160" alt="op03_lowangle_hero"></a> |
+| <a href="hd_size/pdgs/pack/op04_arcade_shooter"><img src="hd_size/pdgs/pack/op04_arcade_shooter/op04_arcade_shooter_002-169_168_0.041_640x360_raw.webp" width="160" alt="op04_arcade_shooter"></a> | <a href="hd_size/pdgs/pack/op06_motorcycle_ride"><img src="hd_size/pdgs/pack/op06_motorcycle_ride/op06_motorcycle_ride_003-169_167_0.041_640x360_raw.webp" width="160" alt="op06_motorcycle_ride"></a> |   |
