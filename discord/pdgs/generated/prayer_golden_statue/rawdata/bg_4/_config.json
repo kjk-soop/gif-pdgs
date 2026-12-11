@@ -1,0 +1,19 @@
+{
+  "prompt": "Simplified bold stained glass window using the reference image only for its rough layout: big flat single-color glass pieces, each outlined by a very thick black lead line, fine detail merged away, light shining through translucent glass with slight color mottling. A row of tall dark card-shaped glass panels: in the center left a red wolf-like beast, in the center right a hulking purple and green beast, smaller creature cards at both edges, dark stone arches above, deep crimson and black glass floor below. Leave out all numbers, icons and health bars.",
+  "reference_image_note": "_ref/source.png = user-attached card-game screenshot (586x328)",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs/generated/prayer_golden_statue/rawdata/bg_4/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "2048x1152",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: chunky stained-glass restyle like bg_1~3. Run with raw_dir patched to rawdata/bg_4."
+}

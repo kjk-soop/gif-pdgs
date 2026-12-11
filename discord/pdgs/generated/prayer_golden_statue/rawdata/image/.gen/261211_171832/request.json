@@ -1,0 +1,20 @@
+{
+  "prompt": "Same flat 2D cartoon drawing style as the reference: thick black outlines, simple flat colors, no realistic shading. The reference character as a cute chibi gold statue, drawn entirely in gold tones: very large round head, tiny stubby body, messy short hair, webbed fin-ears, very long gold robe that reaches the ground and completely covers the feet. Eyes closed, drawn as two very small short curved lines, strongly crooked: one eye high near the bangs, the other much lower near the cheek, big height difference, no dots or marks on the face. Mouth fully closed as a small straight line. Standing upright facing forward on a small gold pedestal. The right hand points toward the viewer with only the middle finger extended. The left hand holds a round ball with a star drawn on it at chest height. No halo. Background plain full-bleed solid flat cyan #00FFFF. Entire figure and pedestal visible, shrunk to leave generous margin on all sides.",
+  "prompt_suffix": "",
+  "prompt_sent": "Same flat 2D cartoon drawing style as the reference: thick black outlines, simple flat colors, no realistic shading. The reference character as a cute chibi gold statue, drawn entirely in gold tones: very large round head, tiny stubby body, messy short hair, webbed fin-ears, very long gold robe that reaches the ground and completely covers the feet. Eyes closed, drawn as two very small short curved lines, strongly crooked: one eye high near the bangs, the other much lower near the cheek, big height difference, no dots or marks on the face. Mouth fully closed as a small straight line. Standing upright facing forward on a small gold pedestal. The right hand points toward the viewer with only the middle finger extended. The left hand holds a round ball with a star drawn on it at chest height. No halo. Background plain full-bleed solid flat cyan #00FFFF. Entire figure and pedestal visible, shrunk to leave generous margin on all sides.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/arms_crossed_disgust/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1.5K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: golden saint statue, fainted (swoon) pose, per user request. | try 2: keep cartoon style per user. | try 3: standing, no halo, no hands/feet. | try 4: chibi, eyes closed, mouth closed, line limbs, one arm raised with middle finger. | try 4: chibi, eyes/mouth closed, line limbs, one arm raised with middle finger, other holds star ball. | try 4: chibi, eyes/mouth closed, feet hidden by robe, right hand middle finger forward, left holds star ball at chest. | try 5: smaller diagonal closed eyes, straight-line hands, wider margin. | try 6: both eyes closed arcs, wire-line arms/hands per user ref image, wider margin. | try 7: based on .gen/261211_170942 prompt; smaller crooked eyes, longer robe, chibi, wider margin. | try 8: skill-compliant short prompt; crooked tiny eyes no dot, wire-line arms via ref image 2. | try 9: reverted to try 7 prompt (no extra ref); only eyes made more crooked, no face dot.",
+  "created_at": "2026-12-11T17:18:32"
+}

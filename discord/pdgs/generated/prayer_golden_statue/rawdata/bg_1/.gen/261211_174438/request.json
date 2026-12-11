@@ -1,0 +1,20 @@
+{
+  "prompt": "Redraw the reference image as a cathedral stained glass window. Keep the same composition: a golden winged deity at the upper center inside a ring, surrounded by a huge radiating fan of purple and pink petal-shaped shards, many glowing blue orbs scattered across the lower half, a fiery yellow burst at the bottom center over a red-orange sky. Every shape becomes a piece of colored glass separated by thick black lead lines, with light shining through and subtle glass texture. Leave out all game interface text, numbers and score bars.",
+  "prompt_suffix": "",
+  "prompt_sent": "Redraw the reference image as a cathedral stained glass window. Keep the same composition: a golden winged deity at the upper center inside a ring, surrounded by a huge radiating fan of purple and pink petal-shaped shards, many glowing blue orbs scattered across the lower half, a fiery yellow burst at the bottom center over a red-orange sky. Every shape becomes a piece of colored glass separated by thick black lead lines, with light shining through and subtle glass texture. Leave out all game interface text, numbers and score bars.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "1536x2048",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle of user screenshot, stored as rawdata/bg_1 (s01 run with raw_dir patched to bg_1).",
+  "created_at": "2026-12-11T17:44:38"
+}

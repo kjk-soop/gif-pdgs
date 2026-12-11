@@ -1,0 +1,20 @@
+{
+  "prompt": "Extremely simplified, minimal stained glass window, like a children's mosaic, using the reference image only for its rough layout: only about fifteen huge flat single-color glass pieces, each outlined by a very thick black lead line, every detail merged away. A large white glass panel with the big red words SOL GRYN as bold glass letters and a small red oval badge, a red glass band below it, a few big round pale pink glass bubbles, a black glass frame around the edges. At the bottom center keep a small yellow star with a little of its detail and a yellow glass burst behind it. Leave out all small text.",
+  "prompt_suffix": "",
+  "prompt_sent": "Extremely simplified, minimal stained glass window, like a children's mosaic, using the reference image only for its rough layout: only about fifteen huge flat single-color glass pieces, each outlined by a very thick black lead line, every detail merged away. A large white glass panel with the big red words SOL GRYN as bold glass letters and a small red oval badge, a red glass band below it, a few big round pale pink glass bubbles, a black glass frame around the edges. At the bottom center keep a small yellow star with a little of its detail and a yellow glass burst behind it. Leave out all small text.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_2/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "2048x1376",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: chunky stained-glass restyle like bg_1 step 1; star at bottom center keeps slight detail. Run with raw_dir patched to rawdata/bg_2.",
+  "created_at": "2026-12-11T18:10:08"
+}

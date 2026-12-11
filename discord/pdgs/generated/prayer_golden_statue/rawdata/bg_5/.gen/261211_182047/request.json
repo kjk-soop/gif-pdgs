@@ -1,0 +1,20 @@
+{
+  "prompt": "Simplified bold stained glass window using the reference image only for its rough layout: big flat single-color glass pieces, each outlined by a very thick black lead line, fine detail merged away, light shining through translucent glass with slight color mottling. A muscular jaguar-headed wrestler at the center, roaring, spotted orange jaguar head, green jacket, plain white tank top over a broad chest fully visible, both fists in black fingerless gloves clenched in front of the chest. Behind him warm amber lantern glass on the left and dark brown wooden temple pillars. The chest area is one clean white glass panel.",
+  "prompt_suffix": "",
+  "prompt_sent": "Simplified bold stained glass window using the reference image only for its rough layout: big flat single-color glass pieces, each outlined by a very thick black lead line, fine detail merged away, light shining through translucent glass with slight color mottling. A muscular jaguar-headed wrestler at the center, roaring, spotted orange jaguar head, green jacket, plain white tank top over a broad chest fully visible, both fists in black fingerless gloves clenched in front of the chest. Behind him warm amber lantern glass on the left and dark brown wooden temple pillars. The chest area is one clean white glass panel.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_5/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "2048x1856",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle like bg_4; lettering removed. Run with raw_dir patched to rawdata/bg_5.",
+  "created_at": "2026-12-11T18:20:47"
+}

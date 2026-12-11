@@ -1,0 +1,20 @@
+{
+  "prompt": "Keep this stained glass window exactly as it is, including the size and position of the small blue fighter ship in the middle of the bottom circle. Redraw only that ship in the same simplified stained glass style as the rest: five or six big flat single-color glass pieces with very thick black lead lines, all fine detail merged away, and replace the square box behind it with the same pale glass as the circle.",
+  "prompt_suffix": "",
+  "prompt_sent": "Keep this stained glass window exactly as it is, including the size and position of the small blue fighter ship in the middle of the bottom circle. Redraw only that ship in the same simplified stained glass style as the rest: five or six big flat single-color glass pieces with very thick black lead lines, all fine detail merged away, and replace the square box behind it with the same pale glass as the circle.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/_ref/guide_small_ship.png",
+    "additional_reference_images": null,
+    "size": "1536x2048",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle of user screenshot, stored as rawdata/bg_1 (s01 run with raw_dir patched to bg_1). | try 2: stronger stained-glass wording up front. | try 3: from .gen/261211_174554, ship from user image in bottom circle, stronger stained glass. | try 4: from .gen/261211_175447; ship centered and enlarged in circle; fewer, larger glass pieces. | try 5 (step 1/2): chunky stained glass from source layout, empty bottom circle. | try 6 (step 2/2): ship into circle of .gen/261211_180140. | try 7 (step 1/2): ~30 pieces, ~20 petals, 8 discs. | try 8 (step 2/2): small centered ship into .gen/261211_180311. | try 9 (step 1/2): ~15 pieces, ~10 petals, 5 discs. | try 10 (step 2/2): small centered ship into .gen/261211_180412. | try 11 (step 2): ship pasted small as guide, simplified to chunky glass.",
+  "created_at": "2026-12-11T18:05:38"
+}

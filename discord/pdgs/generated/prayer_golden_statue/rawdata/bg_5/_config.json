@@ -1,0 +1,19 @@
+{
+  "prompt": "Extremely simplified stained glass window, like a children's mosaic, using the reference image only for its rough layout: about forty huge flat glass pieces in total, each outlined by a very thick black lead line, every fine detail merged away everywhere, including the head and the background, translucent glass with slight color mottling. A roaring jaguar-headed wrestler at the center: the jaguar head built from a few big orange glass pieces with a handful of large black spot pieces, big white muzzle and ruff pieces, a green jacket in large green panes, a plain white tank top as one clean white glass panel over the chest, two black glove fists in front of the chest. Background in a few large panes: an amber lantern glow on the left, two dark brown pillars, warm dim temple panes.",
+  "reference_image_note": "_ref/source.png = user-attached fighting-game victory screenshot (1462x1322); overlay lettering removed by describing a clean chest",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs/generated/prayer_golden_statue/rawdata/bg_5/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "2048x1856",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle like bg_4; lettering removed. Run with raw_dir patched to rawdata/bg_5. | try 2: from source, ~40 pieces incl. head and background."
+}

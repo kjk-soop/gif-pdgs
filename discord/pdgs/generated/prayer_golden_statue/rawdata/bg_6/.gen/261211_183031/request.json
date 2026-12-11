@@ -1,0 +1,20 @@
+{
+  "prompt": "Keep this cathedral image exactly as it is: same dark ivory interior, columns, arches, lighting and the tall stained glass window on the right. Only change the left side: between the columns there is now just the plain dark ivory stone wall and the empty stone floor, continuing the same arch and wall pattern.",
+  "prompt_suffix": "",
+  "prompt_sent": "Keep this cathedral image exactly as it is: same dark ivory interior, columns, arches, lighting and the tall stained glass window on the right. Only change the left side: between the columns there is now just the plain dark ivory stone wall and the empty stone floor, continuing the same arch and wall pattern.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_6/.gen/261211_182931/base_full.png",
+    "additional_reference_images": null,
+    "size": "2048x1152",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: combined cathedral bg: left merged stained glass window, right stone statue + altar, 2D illustration. Run with raw_dir patched to rawdata/bg_6. | try 2: swap sides (statue left, window right), window as tall tower with 5 stacked tiers, more harmonious. | try 2: statue+altar left, window right as tall 5-tier tower, ivory interior, overall dark, harmonious. | try 3: dropped bg_3 and bg_5; three tiers. | try 4: edit 182931, left side emptied (statue/altar gone), described positively.",
+  "created_at": "2026-12-11T18:30:31"
+}

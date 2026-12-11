@@ -1,0 +1,370 @@
+{
+  "spec": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\gif-pdgs\\discord\\pdgs_dummy\\generated\\prayer_golden_statue\\rawdata\\video\\previz\\work\\spec.json",
+  "out": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\gif-pdgs\\discord\\pdgs_dummy\\generated\\prayer_golden_statue\\rawdata\\video\\previz\\work",
+  "video": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\gif-pdgs\\discord\\pdgs_dummy\\generated\\prayer_golden_statue\\rawdata\\video\\previz\\previz.mp4",
+  "info": {
+    "file": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\gif-pdgs\\discord\\pdgs_dummy\\generated\\prayer_golden_statue\\rawdata\\video\\previz\\previz.mp4",
+    "duration": 5.0,
+    "width": 720,
+    "height": 720,
+    "fps": 24.0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_transfer": "",
+    "color_primaries": "",
+    "hdr": false,
+    "rotation": 0,
+    "has_audio": false,
+    "audio_codec": null,
+    "size_bytes": 121668
+  },
+  "qc": {
+    "cuts": {
+      "C1": {
+        "objects": {
+          "statue": {
+            "max_screen_pct": 17.6,
+            "visible_frames": 41,
+            "clipped_frames": 0,
+            "checked": 41,
+            "min_cam_dist_m": 4.18
+          },
+          "worshipper": {
+            "max_screen_pct": 4.0,
+            "visible_frames": 41,
+            "clipped_frames": 0,
+            "checked": 41,
+            "min_cam_dist_m": 4.28
+          },
+          "basket": {
+            "max_screen_pct": 1.1,
+            "visible_frames": 41,
+            "clipped_frames": 0,
+            "checked": 41,
+            "min_cam_dist_m": 4.14
+          }
+        },
+        "camera_mode": "fixed"
+      }
+    },
+    "objects": {
+      "statue": {
+        "kind": "person",
+        "color": "statue",
+        "world_track": [
+          [
+            0.0,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            0.5,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            1.0,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            1.5,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            2.0,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            2.5,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            3.0,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            3.5,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            4.0,
+            0.0,
+            0.7,
+            0.3
+          ],
+          [
+            4.5,
+            0.0,
+            0.7,
+            0.3
+          ]
+        ]
+      },
+      "worshipper": {
+        "kind": "person",
+        "color": "worshipper",
+        "world_track": [
+          [
+            0.0,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            0.5,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            1.0,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            1.5,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            2.0,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            2.5,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            3.0,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            3.5,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            4.0,
+            0.55,
+            -0.65,
+            -0.2
+          ],
+          [
+            4.5,
+            0.55,
+            -0.65,
+            -0.2
+          ]
+        ]
+      },
+      "basket": {
+        "kind": "product",
+        "color": "basket",
+        "world_track": [
+          [
+            0.0,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            0.5,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            1.0,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            1.5,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            2.0,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            2.5,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            3.0,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            3.5,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            4.0,
+            0.0,
+            -0.05,
+            0.15
+          ],
+          [
+            4.5,
+            0.0,
+            -0.05,
+            0.15
+          ]
+        ]
+      }
+    },
+    "warnings": [],
+    "facing_marker": [],
+    "facing_to_lens": {
+      "statue": [
+        [
+          0.0,
+          50,
+          "오른쪽"
+        ],
+        [
+          0.5,
+          50,
+          "오른쪽"
+        ],
+        [
+          1.0,
+          50,
+          "오른쪽"
+        ],
+        [
+          1.5,
+          50,
+          "오른쪽"
+        ],
+        [
+          2.0,
+          50,
+          "오른쪽"
+        ],
+        [
+          2.5,
+          50,
+          "오른쪽"
+        ],
+        [
+          3.0,
+          50,
+          "오른쪽"
+        ],
+        [
+          3.5,
+          50,
+          "오른쪽"
+        ],
+        [
+          4.0,
+          50,
+          "오른쪽"
+        ],
+        [
+          4.5,
+          50,
+          "오른쪽"
+        ]
+      ],
+      "worshipper": [
+        [
+          0.0,
+          90,
+          "왼쪽"
+        ],
+        [
+          0.5,
+          90,
+          "왼쪽"
+        ],
+        [
+          1.0,
+          90,
+          "왼쪽"
+        ],
+        [
+          1.5,
+          90,
+          "왼쪽"
+        ],
+        [
+          2.0,
+          90,
+          "왼쪽"
+        ],
+        [
+          2.5,
+          90,
+          "왼쪽"
+        ],
+        [
+          3.0,
+          90,
+          "왼쪽"
+        ],
+        [
+          3.5,
+          90,
+          "왼쪽"
+        ],
+        [
+          4.0,
+          90,
+          "왼쪽"
+        ],
+        [
+          4.5,
+          90,
+          "왼쪽"
+        ]
+      ]
+    },
+    "engine": "BLENDER_WORKBENCH",
+    "frames": 120
+  },
+  "seedance_video_ok": true,
+  "quick": false,
+  "warnings": [],
+  "compare": null,
+  "blend": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\gif-pdgs\\discord\\pdgs_dummy\\generated\\prayer_golden_statue\\rawdata\\video\\previz\\work\\previz.blend",
+  "diff_prev": [
+    "바뀐 물체 worshipper: bend 0.12~0.42초, 0.62~0.92초, 1.12~1.42초, 1.62~1.92초, 2.12~2.42초, 2.62~2.92초, 3.12~3.42초, 3.62~3.92초, 4.12~4.42초, 4.62~4.92초(최대 7.415°) · hand_l 0.08~0.42초, 0.58~0.92초, 1.08~1.42초, 1.58~1.92초, 2.08~2.42초, 2.58~2.92초, 3.08~3.42초, 3.58~3.92초, 4.08~4.42초, 4.58~4.92초(최대 0.05m) · hand_r 0.00~0.17초, 0.33~0.67초, 0.83~1.17초, 1.33~1.67초, 1.83~2.17초, 2.33~2.67초, 2.83~3.17초, 3.33~3.67초, 3.83~4.17초, 4.33~4.67초, 4.83~5.00초(최대 0.05m)",
+    "그대로인 물체 2개"
+  ]
+}

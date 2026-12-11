@@ -1,0 +1,28 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. The character sways its waist and shoulders slowly left then right, head leaning along, hands staying on the hips, feet planted, and the sway repeats so the end matches the start.",
+  "prompt_suffix": "[Character] Chibi character with a huge head, closed curved-arc eyes with lashes, small smile, olive-green hair, green ear-fins, gray hoodie, black pants, flat outline-free vector style. [Constraints] Keep only a single character in the frame, subtitle-free, no logo. Flat solid cyan background stays uniform; face and style do not change.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/gif-pdgs/discord/pdgs/generated/helltaker_dance/rawdata/video/keyframe_pad.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/gif-pdgs/discord/pdgs/generated/helltaker_dance/rawdata/video/keyframe_pad.png"
+    ],
+    "previz_prefix": "The character is [Image 1]; the opening frame matches [Image 1]. Follow the waist-and-shoulder sway, head lean and timing of [Video 1] exactly; the gray figure in [Video 1] is only a motion guide: do not copy its colors, hair, face, outfit or tail, and it must not appear."
+  },
+  "note": "v-neutral: reference_video = ref_3 strip with color/hair/crown removed (gray silhouette, 640x640, 2 sway cycles); character from keyframe_pad.png"
+}

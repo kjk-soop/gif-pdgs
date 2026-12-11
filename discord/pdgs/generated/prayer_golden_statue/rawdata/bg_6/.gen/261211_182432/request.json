@@ -1,0 +1,25 @@
+{
+  "prompt": "2D illustrated cathedral interior background, clean flat cartoon style with bold outlines and soft cel shading. On the left wall, one tall gothic arched stained glass window that combines the five reference stained glass images into a single harmonious design: each reference becomes one panel of the window, arranged together in a unified lead frame with matching colors and glowing light. On the right side, a grey stone statue standing on a pedestal, with a low stone altar in front of it. Stone floor, columns and vaulted arches, warm light from the window falling across the floor.",
+  "prompt_suffix": "",
+  "prompt_sent": "2D illustrated cathedral interior background, clean flat cartoon style with bold outlines and soft cel shading. On the left wall, one tall gothic arched stained glass window that combines the five reference stained glass images into a single harmonious design: each reference becomes one panel of the window, arranged together in a unified lead frame with matching colors and glowing light. On the right side, a grey stone statue standing on a pedestal, with a low stone altar in front of it. Stone floor, columns and vaulted arches, warm light from the window falling across the floor.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/.gen/261211_180701/base.png",
+    "additional_reference_images": [
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_2/base.png",
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_3/base.png",
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_4/base.png",
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_5/base.png"
+    ],
+    "size": "2048x1152",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: combined cathedral bg: left merged stained glass window, right stone statue + altar, 2D illustration. Run with raw_dir patched to rawdata/bg_6.",
+  "created_at": "2026-12-11T18:24:32"
+}

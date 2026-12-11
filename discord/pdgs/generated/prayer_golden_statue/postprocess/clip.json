@@ -1,0 +1,7 @@
+{
+  "range": [
+    5,
+    29
+  ],
+  "note": "2026-12-11: user range 5-29, tc only, 1x (playback_speed 0.8). Source: square crop .frame (001-based)."
+}

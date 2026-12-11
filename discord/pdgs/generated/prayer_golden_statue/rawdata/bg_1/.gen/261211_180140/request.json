@@ -1,0 +1,20 @@
+{
+  "prompt": "Simple bold stained glass window using the reference image only for its layout: about sixty large flat single-color glass pieces, each outlined by a thick black lead line, every small detail merged into big shapes. A golden winged figure in a ring at the upper center, a wide radiating fan of large purple and pink glass petals around it, a dozen big round blue glass discs in the lower half, a red-orange glass sky, and at the bottom center an empty pale round glass circle framed by large yellow sun rays. Leave out all game interface text and numbers.",
+  "prompt_suffix": "",
+  "prompt_sent": "Simple bold stained glass window using the reference image only for its layout: about sixty large flat single-color glass pieces, each outlined by a thick black lead line, every small detail merged into big shapes. A golden winged figure in a ring at the upper center, a wide radiating fan of large purple and pink glass petals around it, a dozen big round blue glass discs in the lower half, a red-orange glass sky, and at the bottom center an empty pale round glass circle framed by large yellow sun rays. Leave out all game interface text and numbers.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "1536x2048",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle of user screenshot, stored as rawdata/bg_1 (s01 run with raw_dir patched to bg_1). | try 2: stronger stained-glass wording up front. | try 3: from .gen/261211_174554, ship from user image in bottom circle, stronger stained glass. | try 4: from .gen/261211_175447; ship centered and enlarged in circle; fewer, larger glass pieces. | try 5 (step 1/2): chunky stained glass from source layout, empty bottom circle.",
+  "created_at": "2026-12-11T18:01:40"
+}

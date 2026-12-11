@@ -1,0 +1,20 @@
+{
+  "prompt": "Extremely simplified, minimal stained glass window, like a children's mosaic, using the reference image only for its rough layout: only about twenty huge flat single-color glass pieces, each outlined by a very thick black lead line, every detail merged away. A giant face fills the center: a big black and dark brown glass afro of hair, a peach glass face, angry black glass eyebrows, two round black glass eyes, a wide open black glass mouth. Plain grey glass panes for the brick walls on both sides, a grey glass pillar at the lower left and lower right, and a small band of red, magenta and yellow glass at the top center.",
+  "prompt_suffix": "",
+  "prompt_sent": "Extremely simplified, minimal stained glass window, like a children's mosaic, using the reference image only for its rough layout: only about twenty huge flat single-color glass pieces, each outlined by a very thick black lead line, every detail merged away. A giant face fills the center: a big black and dark brown glass afro of hair, a peach glass face, angry black glass eyebrows, two round black glass eyes, a wide open black glass mouth. Plain grey glass panes for the brick walls on both sides, a grey glass pillar at the lower left and lower right, and a small band of red, magenta and yellow glass at the top center.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_3/_ref/source.png",
+    "additional_reference_images": null,
+    "size": "2048x1312",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: chunky stained-glass restyle like bg_1/bg_2. Run with raw_dir patched to rawdata/bg_3.",
+  "created_at": "2026-12-11T18:15:30"
+}

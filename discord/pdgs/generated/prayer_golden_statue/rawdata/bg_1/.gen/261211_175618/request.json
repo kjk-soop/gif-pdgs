@@ -1,0 +1,22 @@
+{
+  "prompt": "Edit the first image into a simplified stained glass window made of large, chunky glass pieces: merge small details into a few big flat single-color shapes, far fewer pieces overall, each piece outlined by a thick black lead line. Keep the whole composition and colors. The blue fighter ship from the second image sits exactly at the center of the round circle at the bottom, large enough to fill most of the circle, pointing up, also built from a few big flat glass pieces.",
+  "prompt_suffix": "",
+  "prompt_sent": "Edit the first image into a simplified stained glass window made of large, chunky glass pieces: merge small details into a few big flat single-color shapes, far fewer pieces overall, each piece outlined by a thick black lead line. Keep the whole composition and colors. The blue fighter ship from the second image sits exactly at the center of the round circle at the bottom, large enough to fill most of the circle, pointing up, also built from a few big flat glass pieces.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/.gen/261211_175447/base.png",
+    "additional_reference_images": [
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_1/_ref/ship.png"
+    ],
+    "size": "1536x2048",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: stained-glass restyle of user screenshot, stored as rawdata/bg_1 (s01 run with raw_dir patched to bg_1). | try 2: stronger stained-glass wording up front. | try 3: from .gen/261211_174554, ship from user image in bottom circle, stronger stained glass. | try 4: from .gen/261211_175447; ship centered and enlarged in circle; fewer, larger glass pieces.",
+  "created_at": "2026-12-11T17:56:18"
+}

@@ -1,0 +1,31 @@
+{
+  "prompt": "[Motion] 0-5s: the small white figure kneels before the altar facing the golden statue with a desperate, pleading face, eyes screwed tightly shut and brows knitted in anguish. Its palms stay pressed together in front of its chest while both hands shake rapidly forward and back, rubbing hard against each other several times per second, and its head nods forward and back in frantic prayer, never standing up. The golden statue stands perfectly still on its pedestal while a soft golden halo glows gently behind it, slowly pulsing brighter and dimmer. The basket of balls rests still on the altar.",
+  "prompt_suffix": "[Character] The golden statue is the gold chibi figure from [Image 2] with its exact design and pose. The praying figure is a plain all-white deformed chibi humanoid with a big round head, a simple face with a desperate pleading expression, eyes screwed tightly shut and brows knitted, two small visible hands, and no clothing. The basket is a woven basket holding round red, blue and yellow balls, each with a white star. [Constraints] The background is the dark ivory cathedral from [Image 1], with its tall stained glass window, unchanged throughout. 2D illustration style, subtitle-free, no watermark. The halo is a soft steady glow; no sparkles or particle effects.",
+  "prompt_sent": "[Image 1] is the background: the cathedral interior. [Image 2] is the golden statue. [Video 1] gives camera framing, placement, size and timing ONLY; every visual detail comes from the images and text. Colour key: the purple figure is the golden statue from [Image 2] itself, not a wall; the dark purple balls are its hands; the lime figure is the small white praying figure itself, not a background shape; the magenta block is the basket of star balls; the grey blocks are the stone pedestal and the low altar; the grey floor and wall become the cathedral of [Image 1]. The final video shows no purple, lime, magenta or grey blocks. [Motion] Fixed shot, the camera does not move. 0-5s: the small white figure kneels before the altar facing the golden statue with a desperate, pleading face, eyes screwed tightly shut and brows knitted in anguish. Its palms stay pressed together in front of its chest while both hands shake rapidly forward and back, rubbing hard against each other several times per second, and its head nods forward and back in frantic prayer, never standing up. The golden statue stands perfectly still on its pedestal while a soft golden halo glows gently behind it, slowly pulsing brighter and dimmer. The basket of balls rests still on the altar. [Character] The golden statue is the gold chibi figure from [Image 2] with its exact design and pose. The praying figure is a plain all-white deformed chibi humanoid with a big round head, a simple face with a desperate pleading expression, eyes screwed tightly shut and brows knitted, two small visible hands, and no clothing. The basket is a woven basket holding round red, blue and yellow balls, each with a white star. [Constraints] The background is the dark ivory cathedral from [Image 1], with its tall stained glass window, unchanged throughout. 2D illustration style, subtitle-free, no watermark. The halo is a soft steady glow; no sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": null,
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/bg_6/base.png",
+      "output/gif-pdgs/discord/pdgs_dummy/generated/golden_statue_saint_faint/rawdata/image/.gen/261211_170942/base_full.png"
+    ],
+    "previz_prefix": "[Image 1] is the background: the cathedral interior. [Image 2] is the golden statue. [Video 1] gives camera framing, placement, size and timing ONLY; every visual detail comes from the images and text. Colour key: the purple figure is the golden statue from [Image 2] itself, not a wall; the dark purple balls are its hands; the lime figure is the small white praying figure itself, not a background shape; the magenta block is the basket of star balls; the grey blocks are the stone pedestal and the low altar; the grey floor and wall become the cathedral of [Image 1]. The final video shows no purple, lime, magenta or grey blocks."
+  },
+  "note": "2026-12-11: bg_6 background + golden statue (.gen/261211_170942) + previz v8 (5s, 1:1). White chibi prays rubbing hands, statue halo. | v2: praying figure eyes squeezed shut, explicit hand-rubbing motion. | v3: desperate face; hands shake rapidly forward/back rubbing; previz v9 hands ±5cm every 0.25s.",
+  "created_at": "2026-12-11T18:46:30"
+}

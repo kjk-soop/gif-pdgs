@@ -1,0 +1,20 @@
+{
+  "prompt": "Same flat 2D cartoon drawing style as the reference: thick black outlines, simple flat colors, no realistic shading. The reference character as a short chibi gold statue, drawn entirely in gold tones: very large round head, tiny stubby body about as tall as the head, messy short hair, webbed fin-ears, gold robe. Eyes closed as two short curved lines, mouth fully closed as a small straight line. Standing upright on a small gold pedestal. Arms and legs are single thin black lines with no hands and no feet. One arm raised straight up high, ending in a single line with one extended middle finger raised. The other arm hangs straight down. No halo. Background plain full-bleed solid flat cyan #00FFFF. Entire figure visible, centered, generous margin.",
+  "prompt_suffix": "",
+  "prompt_sent": "Same flat 2D cartoon drawing style as the reference: thick black outlines, simple flat colors, no realistic shading. The reference character as a short chibi gold statue, drawn entirely in gold tones: very large round head, tiny stubby body about as tall as the head, messy short hair, webbed fin-ears, gold robe. Eyes closed as two short curved lines, mouth fully closed as a small straight line. Standing upright on a small gold pedestal. Arms and legs are single thin black lines with no hands and no feet. One arm raised straight up high, ending in a single line with one extended middle finger raised. The other arm hangs straight down. No halo. Background plain full-bleed solid flat cyan #00FFFF. Entire figure visible, centered, generous margin.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/arms_crossed_disgust/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1.5K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: golden saint statue, fainted (swoon) pose, per user request. | try 2: keep cartoon style per user. | try 3: standing, no halo, no hands/feet. | try 4: chibi, eyes closed, mouth closed, line limbs, one arm raised with middle finger.",
+  "created_at": "2026-12-11T17:06:45"
+}

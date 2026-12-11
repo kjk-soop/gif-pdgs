@@ -1,0 +1,19 @@
+{
+  "prompt": "Same flat 2D cartoon drawing style as the reference: thick black outlines, simple flat colors. The reference character as a short chibi gold statue, drawn entirely in gold tones: very large round head, tiny stubby body, messy short hair, webbed fin-ears, long gold robe whose hem rests flat on the pedestal. Eyes closed as two tiny curved lines, each as wide as the mouth, one clearly higher than the other. Mouth closed as a small straight line. Standing upright facing forward on a small gold pedestal. The right hand points toward the viewer with only the middle finger extended. The left hand holds a round ball with a star drawn on it at chest height. Plain cyan #00FFFF background, entire figure centered with margin.",
+  "reference_image_note": "image 1 = character design; image 2 (_ref/line_arm_style.png) = user-given wire-line arm/hand style",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/arms_crossed_disgust/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1.5K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "2026-12-11: golden saint statue, fainted (swoon) pose, per user request. | try 2: keep cartoon style per user. | try 3: standing, no halo, no hands/feet. | try 4: chibi, eyes closed, mouth closed, line limbs, one arm raised with middle finger. | try 4: chibi, eyes/mouth closed, line limbs, one arm raised with middle finger, other holds star ball. | try 4: chibi, eyes/mouth closed, feet hidden by robe, right hand middle finger forward, left holds star ball at chest. | try 5: smaller diagonal closed eyes, straight-line hands, wider margin. | try 6: both eyes closed arcs, wire-line arms/hands per user ref image, wider margin. | try 7: based on .gen/261211_170942 prompt; smaller crooked eyes, longer robe, chibi, wider margin. | try 8: skill-compliant short prompt; crooked tiny eyes no dot, wire-line arms via ref image 2. | try 9: reverted to try 7 prompt (no extra ref); only eyes made more crooked, no face dot. | try 10: both eyes must be visible, hand below face. | try 11: from .gen/261211_170942, trimmed; only eye size/height and robe length changed. | try 12: fixed hand orientation wording. | try 13: eye size relative to mouth; hand gesture by naming folded fingers. | try 14: removed negated/named-avoid words (feet, finger names, 'no'). | try 15: 170942 prompt kept nearly verbatim (hand wording unchanged); only eye size/height, robe length edited."
+}
