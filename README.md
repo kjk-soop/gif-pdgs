@@ -24,7 +24,7 @@
 
 <div align="center">
 
-| 파일 | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_128_ic.webp" width="120" alt="128_ic.webp"><br>`128_ic.webp` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_240_ic.png" width="120" alt="xxx_ic.png"><br>`xxx_ic.png` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="120" alt="320_ic.webp"><br>`320_ic.webp` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_44_0.018_320_tc.webp" width="120" alt="320_tc.webp"><br>`320_tc.webp` |
+| 파일 | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_128_ic.webp" width="128" alt="128_ic.webp"><br>`128_ic.webp` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_240_ic.png" width="240" alt="xxx_ic.png"><br>`xxx_ic.png` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="320" alt="320_ic.webp"><br>`320_ic.webp` | <img src="discord/pdgs/pack/helltaker_dance/helltaker_dance_049-092_44_0.018_320_tc.webp" width="320" alt="320_tc.webp"><br>`320_tc.webp` |
 |:---:|:---:|:---:|:---:|:---:|
 | 용도 | 이모지용 | 디스코드 스티커용<br>(apng 방식, 512 KB 제한) | 기본 사이즈 ic | 기본 사이즈 tc |
 
