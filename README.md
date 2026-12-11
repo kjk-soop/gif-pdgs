@@ -1,7 +1,5 @@
 # gif-pdgs
 
-## 팩킹 결과물 읽는 법
-
 ### 색상 방식
 | 방식 | 설명 |
 |---|---|
@@ -32,13 +30,18 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
-## discord/pdgs (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## 다운로드 방법
+
+제목 옆에 다운로드를 클릭하시면 **전체 다운로드**  
+아래 이미지를 클릭하면 해당 이미지를 클릭하면 **개별 다운로드**
+
+## discord/pdgs (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs%2Fpack%2F84_worship" target="_blank" rel="noopener"><img src="discord/pdgs/pack/84_worship/84_worship_004-056_104_0.048_320_ic.webp" width="160" alt="84_worship"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs%2Fpack%2Fmask_reveal" target="_blank" rel="noopener"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
 
-## discord/pdgs_dummy (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## discord/pdgs_dummy (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
@@ -46,7 +49,7 @@
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Fpajama_goodnight" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_73_0.067_320_ic.webp" width="160" alt="pajama_goodnight"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Fpoint_laugh" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_ic.webp" width="160" alt="point_laugh"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Fpopcorn_sunglasses" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_ic.webp" width="160" alt="popcorn_sunglasses"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Fred_top_ribbon" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Fsad_fins_droop" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fdiscord%2Fpdgs_dummy%2Fpack%2Ftouhou_reimu_combined" target="_blank" rel="noopener"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.035_320_ic.webp" width="160" alt="touhou_reimu_combined"></a> |
 
-## hd_size/pdgs (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fhd_size%2Fpdgs%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## hd_size/pdgs (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-pdgs%2Ftree%2Fmaster%2Fhd_size%2Fpdgs%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
