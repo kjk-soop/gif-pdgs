@@ -1,4 +1,4 @@
-# gif-pdgs
+# .
 
 ## 팩킹 결과물 읽는 법
 
@@ -36,7 +36,7 @@
 
 |   |   |   |
 |---|---|---|
-| <a href="discord/pdgs/pack/84_worship"><img src="discord/pdgs/pack/84_worship/84_worship_001-058_154_0.032_320_ic.webp" width="160" alt="84_worship"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
+| <a href="discord/pdgs/pack/84_worship"><img src="discord/pdgs/pack/84_worship/84_worship_004-056_104_0.048_320_ic.webp" width="160" alt="84_worship"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
 
 ## discord/pdgs_dummy
 
@@ -44,7 +44,7 @@
 |---|---|---|
 | <a href="discord/pdgs_dummy/pack/arms_crossed_disgust"><img src="discord/pdgs_dummy/pack/arms_crossed_disgust/arms_crossed_disgust_084-114_31_0.052_320_ic.webp" width="160" alt="arms_crossed_disgust"></a> | <a href="discord/pdgs_dummy/pack/bottle_drink"><img src="discord/pdgs_dummy/pack/bottle_drink/bottle_drink_003-097_77_0.064_320_ic.webp" width="160" alt="bottle_drink"></a> | <a href="discord/pdgs_dummy/pack/helltaker_dance"><img src="discord/pdgs_dummy/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="160" alt="helltaker_dance"></a> |
 | <a href="discord/pdgs_dummy/pack/pajama_goodnight"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_73_0.067_320_ic.webp" width="160" alt="pajama_goodnight"></a> | <a href="discord/pdgs_dummy/pack/point_laugh"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_ic.webp" width="160" alt="point_laugh"></a> | <a href="discord/pdgs_dummy/pack/popcorn_sunglasses"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_ic.webp" width="160" alt="popcorn_sunglasses"></a> |
-| <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon"></a> | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop"></a> | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.024_320_ic.webp" width="160" alt="touhou_reimu_combined"></a> |
+| <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon"></a> | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop"></a> | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.035_320_ic.webp" width="160" alt="touhou_reimu_combined"></a> |
 
 ## hd_size/pdgs
 

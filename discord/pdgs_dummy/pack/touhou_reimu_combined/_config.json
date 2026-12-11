@@ -23,9 +23,9 @@
     }
   ],
   "start_frame": 15,
-  "playback_speed": 1.5,
+  "playback_speed": 1.2,
   "last_frame_hold_frames": 30,
-  "max_total_ms": 5000,
+  "max_total_ms": null,
   "keep_aspect": false,
   "hstack": 1
 }
