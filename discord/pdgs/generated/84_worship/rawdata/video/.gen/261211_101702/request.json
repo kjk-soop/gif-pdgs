@@ -1,0 +1,27 @@
+{
+  "prompt": "[Motion] Fixed shot, the camera does not move. All the white figures face the giant golden 84 statue. Shot 1: starting from the row nearest the statue, each row in turn slowly raises both arms in a banzai cheer, bows deeply to lie prostrate on the ground, then rises back to standing and lowers the arms. The motion ripples through the rows toward the camera, each row about a third of a cycle behind the row in front, one smooth continuous wave that keeps repeating; all figures in a row move together. Throughout, the 84 statue emits its own golden light, its glow gently pulsing and wavering. The last frame returns to exactly the same poses as the first frame so the clip loops seamlessly.",
+  "prompt_suffix": "[Character] Simple small pure white deformed figures in flat 2D cartoon style, plain rounded hands with no fingers. The giant 84 statue is golden and self-luminous: the whole numeral shines with its own soft golden light from within, like a glowing lamp, not reflected light on metal. The stone pedestal has carved reliefs on its front face and nothing standing on top of it besides the 84. [Constraints] Static camera, same framing in every frame. The sky and ground are one flat uniform chroma-key green (#00FF00) with no shading or gradient. Keep the number of figures constant, subtitle-free, no watermark.",
+  "prompt_sent": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the purple blocks are small deformed white humanoid cartoon characters, the magenta blocks form the giant golden numeral 84 statue, the grey blocks are its stone pedestal and steps, the grey floor is plain ground. Follow the positions, camera and timing of [Video 1] exactly; no purple, magenta or grey blocks appear in the result. [Motion] Fixed shot, the camera does not move. All the white figures face the giant golden 84 statue. Shot 1: starting from the row nearest the statue, each row in turn slowly raises both arms in a banzai cheer, bows deeply to lie prostrate on the ground, then rises back to standing and lowers the arms. The motion ripples through the rows toward the camera, each row about a third of a cycle behind the row in front, one smooth continuous wave that keeps repeating; all figures in a row move together. Throughout, the 84 statue emits its own golden light, its glow gently pulsing and wavering. The last frame returns to exactly the same poses as the first frame so the clip loops seamlessly. [Character] Simple small pure white deformed figures in flat 2D cartoon style, plain rounded hands with no fingers. The giant 84 statue is golden and self-luminous: the whole numeral shines with its own soft golden light from within, like a glowing lamp, not reflected light on metal. The stone pedestal has carved reliefs on its front face and nothing standing on top of it besides the 84. [Constraints] Static camera, same framing in every frame. The sky and ground are one flat uniform chroma-key green (#00FF00) with no shading or gradient. Keep the number of figures constant, subtitle-free, no watermark.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "reference_video": "previz",
+    "previz_prefix": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the purple blocks are small deformed white humanoid cartoon characters, the magenta blocks form the giant golden numeral 84 statue, the grey blocks are its stone pedestal and steps, the grey floor is plain ground. Follow the positions, camera and timing of [Video 1] exactly; no purple, magenta or grey blocks appear in the result.",
+    "keyframe": null,
+    "last_frame": null,
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "84_worship v4 prompt: self-luminous 84 (no metal reflection, no halo disc), plain white figures (chibi wording removed), no fingers, pedestal reliefs only (no statue on pedestal), flat green, loop.",
+  "created_at": "2026-12-11T10:17:02"
+}

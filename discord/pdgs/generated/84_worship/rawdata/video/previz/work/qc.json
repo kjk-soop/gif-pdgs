@@ -1,0 +1,7486 @@
+{
+  "cuts": {
+    "C1": {
+      "objects": {
+        "statue_8a": {
+          "max_screen_pct": 5.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 50.03
+        },
+        "statue_8b": {
+          "max_screen_pct": 1.4,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 43.7
+        },
+        "statue_8c": {
+          "max_screen_pct": 1.6,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 39.63
+        },
+        "statue_8d": {
+          "max_screen_pct": 2.5,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 38.12
+        },
+        "statue_8e": {
+          "max_screen_pct": 3.4,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 37.89
+        },
+        "statue_8f": {
+          "max_screen_pct": 2.8,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 42.13
+        },
+        "statue_8g": {
+          "max_screen_pct": 4.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 41.5
+        },
+        "statue_4f": {
+          "max_screen_pct": 1.0,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 47.22
+        },
+        "statue_4b": {
+          "max_screen_pct": 0.8,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 56.21
+        },
+        "statue_4g": {
+          "max_screen_pct": 1.5,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 46.47
+        },
+        "statue_4c": {
+          "max_screen_pct": 0.9,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 53.11
+        },
+        "worshipper_1": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 27.26
+        },
+        "worshipper_2": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 24,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 30.33
+        },
+        "worshipper_3": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 39.83
+        },
+        "worshipper_4": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 45.74
+        },
+        "worshipper_5": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 27.22
+        },
+        "worshipper_6": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 19,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 33.49
+        },
+        "worshipper_7": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 24.59
+        },
+        "worshipper_8": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 24.69
+        },
+        "worshipper_9": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 22.57
+        },
+        "worshipper_10": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 8,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 36.66
+        },
+        "worshipper_11": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 22.54
+        },
+        "worshipper_12": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 21.24
+        },
+        "worshipper_13": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 17.39
+        },
+        "worshipper_14": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 42.17
+        },
+        "worshipper_15": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 20.92
+        },
+        "worshipper_16": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 48.77
+        },
+        "worshipper_17": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 42.81
+        },
+        "worshipper_18": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 21.18
+        },
+        "worshipper_19": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 29,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 20.77
+        },
+        "worshipper_20": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 25,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 34.98
+        },
+        "worshipper_21": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 27.46
+        },
+        "worshipper_22": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 18.71
+        },
+        "worshipper_23": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 23.97
+        },
+        "worshipper_24": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 18.61
+        },
+        "worshipper_25": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 41.37
+        },
+        "worshipper_26": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 17.4
+        },
+        "worshipper_27": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 27.59
+        },
+        "worshipper_28": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 45.52
+        },
+        "worshipper_29": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 24.09
+        },
+        "worshipper_30": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 18,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 38.62
+        },
+        "worshipper_31": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 21.06
+        },
+        "worshipper_32": {
+          "max_screen_pct": 0.3,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 17.07
+        },
+        "worshipper_33": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 15,
+          "clipped_frames": 24,
+          "checked": 33,
+          "min_cam_dist_m": 20.54
+        },
+        "worshipper_34": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 16,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 37.37
+        },
+        "worshipper_35": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 20.71
+        },
+        "worshipper_36": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 45.22
+        },
+        "worshipper_37": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 48.89
+        },
+        "worshipper_38": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 13.76
+        },
+        "worshipper_39": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 33.18
+        },
+        "worshipper_40": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 24.7
+        },
+        "worshipper_41": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 28.74
+        },
+        "worshipper_42": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 26,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 31.31
+        },
+        "worshipper_43": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 17.21
+        },
+        "worshipper_44": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 52.39
+        },
+        "worshipper_45": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 14.68
+        },
+        "worshipper_46": {
+          "max_screen_pct": 0.5,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 13.2
+        },
+        "worshipper_47": {
+          "max_screen_pct": 0.5,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 10.62
+        },
+        "worshipper_48": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 6,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 44.66
+        },
+        "worshipper_49": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 35.87
+        },
+        "worshipper_50": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 26.21
+        },
+        "worshipper_51": {
+          "max_screen_pct": 0.4,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 10.73
+        },
+        "worshipper_52": {
+          "max_screen_pct": 0.3,
+          "visible_frames": 33,
+          "clipped_frames": 33,
+          "checked": 33,
+          "min_cam_dist_m": 17.19
+        },
+        "worshipper_53": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 24.55
+        },
+        "worshipper_54": {
+          "max_screen_pct": 0.2,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 14.61
+        },
+        "worshipper_55": {
+          "max_screen_pct": 0.1,
+          "visible_frames": 33,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 28.95
+        },
+        "worshipper_56": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 21.52
+        },
+        "worshipper_57": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 52.68
+        },
+        "worshipper_58": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 30.98
+        },
+        "worshipper_59": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 26.47
+        },
+        "worshipper_60": {
+          "max_screen_pct": 0.8,
+          "visible_frames": 33,
+          "clipped_frames": 5,
+          "checked": 33,
+          "min_cam_dist_m": 13.02
+        },
+        "worshipper_61": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 16.99
+        },
+        "worshipper_65": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 31.25
+        },
+        "worshipper_66": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 16,
+          "checked": 33,
+          "min_cam_dist_m": 40.36
+        },
+        "worshipper_67": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 56.32
+        },
+        "worshipper_68": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 21.73
+        },
+        "worshipper_69": {
+          "max_screen_pct": 0.0,
+          "visible_frames": 0,
+          "clipped_frames": 0,
+          "checked": 33,
+          "min_cam_dist_m": 48.77
+        }
+      },
+      "camera_mode": "fixed"
+    }
+  },
+  "objects": {
+    "statue_8a": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          0.5,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          1.0,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          1.5,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          2.0,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          2.5,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          3.0,
+          -12.793,
+          11.0,
+          37.404
+        ],
+        [
+          3.5,
+          -12.793,
+          11.0,
+          37.404
+        ]
+      ]
+    },
+    "statue_8b": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          0.5,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          1.0,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          1.5,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          2.0,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          2.5,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          3.0,
+          -4.856,
+          11.0,
+          23.426
+        ],
+        [
+          3.5,
+          -4.856,
+          11.0,
+          23.426
+        ]
+      ]
+    },
+    "statue_8c": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          0.5,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          1.0,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          1.5,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          2.0,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          2.5,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          3.0,
+          -4.856,
+          11.0,
+          5.42
+        ],
+        [
+          3.5,
+          -4.856,
+          11.0,
+          5.42
+        ]
+      ]
+    },
+    "statue_8d": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          0.5,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          1.0,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          1.5,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          2.0,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          2.5,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          3.0,
+          -12.793,
+          11.0,
+          5.42
+        ],
+        [
+          3.5,
+          -12.793,
+          11.0,
+          5.42
+        ]
+      ]
+    },
+    "statue_8e": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          0.5,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          1.0,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          1.5,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          2.0,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          2.5,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          3.0,
+          -20.732,
+          11.0,
+          5.42
+        ],
+        [
+          3.5,
+          -20.732,
+          11.0,
+          5.42
+        ]
+      ]
+    },
+    "statue_8f": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          0.5,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          1.0,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          1.5,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          2.0,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          2.5,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          3.0,
+          -20.732,
+          11.0,
+          23.426
+        ],
+        [
+          3.5,
+          -20.732,
+          11.0,
+          23.426
+        ]
+      ]
+    },
+    "statue_8g": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          0.5,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          1.0,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          1.5,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          2.0,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          2.5,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          3.0,
+          -12.793,
+          11.0,
+          21.411
+        ],
+        [
+          3.5,
+          -12.793,
+          11.0,
+          21.411
+        ]
+      ]
+    },
+    "statue_4f": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          0.5,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          1.0,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          1.5,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          2.0,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          2.5,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          3.0,
+          4.856,
+          11.0,
+          23.426
+        ],
+        [
+          3.5,
+          4.856,
+          11.0,
+          23.426
+        ]
+      ]
+    },
+    "statue_4b": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          0.5,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          1.0,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          1.5,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          2.0,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          2.5,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          3.0,
+          20.732,
+          11.0,
+          23.426
+        ],
+        [
+          3.5,
+          20.732,
+          11.0,
+          23.426
+        ]
+      ]
+    },
+    "statue_4g": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          0.5,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          1.0,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          1.5,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          2.0,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          2.5,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          3.0,
+          12.793,
+          11.0,
+          21.411
+        ],
+        [
+          3.5,
+          12.793,
+          11.0,
+          21.411
+        ]
+      ]
+    },
+    "statue_4c": {
+      "kind": "product",
+      "color": "magenta",
+      "world_track": [
+        [
+          0.0,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          0.5,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          1.0,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          1.5,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          2.0,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          2.5,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          3.0,
+          20.732,
+          11.0,
+          5.42
+        ],
+        [
+          3.5,
+          20.732,
+          11.0,
+          5.42
+        ]
+      ]
+    },
+    "worshipper_1": {
+      "kind": "person",
+      "color": "worshipper_1",
+      "world_track": [
+        [
+          0.0,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          0.5,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          1.0,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          1.5,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          2.0,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          2.5,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          3.0,
+          3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          3.5,
+          3.252,
+          -10.758,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_2": {
+      "kind": "person",
+      "color": "worshipper_2",
+      "world_track": [
+        [
+          0.0,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          0.5,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          1.0,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          1.5,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          2.0,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          2.5,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          3.0,
+          6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          3.5,
+          6.432,
+          -10.039,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_3": {
+      "kind": "person",
+      "color": "worshipper_3",
+      "world_track": [
+        [
+          0.0,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          0.5,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          1.0,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          1.5,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          2.0,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          2.5,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          3.0,
+          14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          3.5,
+          14.863,
+          -5.22,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_4": {
+      "kind": "person",
+      "color": "worshipper_4",
+      "world_track": [
+        [
+          0.0,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          0.5,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          1.0,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          1.5,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          2.0,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          2.5,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          3.0,
+          18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          3.5,
+          18.956,
+          -0.166,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_5": {
+      "kind": "person",
+      "color": "worshipper_5",
+      "world_track": [
+        [
+          0.0,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          0.5,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          1.0,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          1.5,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          2.0,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          2.5,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          3.0,
+          -18.956,
+          -0.166,
+          -0.08
+        ],
+        [
+          3.5,
+          -18.956,
+          -0.166,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_6": {
+      "kind": "person",
+      "color": "worshipper_6",
+      "world_track": [
+        [
+          0.0,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          0.5,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          1.0,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          1.5,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          2.0,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          2.5,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          3.0,
+          9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          3.5,
+          9.471,
+          -8.857,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_7": {
+      "kind": "person",
+      "color": "worshipper_7",
+      "world_track": [
+        [
+          0.0,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          0.5,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          1.0,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          1.5,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          2.0,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          2.5,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          3.0,
+          -17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          3.5,
+          -17.097,
+          -2.845,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_8": {
+      "kind": "person",
+      "color": "worshipper_8",
+      "world_track": [
+        [
+          0.0,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          0.5,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          1.0,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          1.5,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          2.0,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          2.5,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          3.0,
+          0.0,
+          -11.0,
+          -0.08
+        ],
+        [
+          3.5,
+          0.0,
+          -11.0,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_9": {
+      "kind": "person",
+      "color": "worshipper_9",
+      "world_track": [
+        [
+          0.0,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          0.5,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          1.0,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          1.5,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          2.0,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          2.5,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          3.0,
+          -3.252,
+          -10.758,
+          -0.08
+        ],
+        [
+          3.5,
+          -3.252,
+          -10.758,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_10": {
+      "kind": "person",
+      "color": "worshipper_10",
+      "world_track": [
+        [
+          0.0,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          0.5,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          1.0,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          1.5,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          2.0,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          2.5,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          3.0,
+          12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          3.5,
+          12.302,
+          -7.239,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_11": {
+      "kind": "person",
+      "color": "worshipper_11",
+      "world_track": [
+        [
+          0.0,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          0.5,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          1.0,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          1.5,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          2.0,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          2.5,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          3.0,
+          -14.863,
+          -5.22,
+          -0.08
+        ],
+        [
+          3.5,
+          -14.863,
+          -5.22,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_12": {
+      "kind": "person",
+      "color": "worshipper_12",
+      "world_track": [
+        [
+          0.0,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          0.5,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          1.0,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          1.5,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          2.0,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          2.5,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          3.0,
+          -6.432,
+          -10.039,
+          -0.08
+        ],
+        [
+          3.5,
+          -6.432,
+          -10.039,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_13": {
+      "kind": "person",
+      "color": "worshipper_13",
+      "world_track": [
+        [
+          0.0,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          0.5,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          1.0,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          1.5,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          2.0,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          2.5,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          3.0,
+          -12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          3.5,
+          -12.703,
+          -11.226,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_14": {
+      "kind": "person",
+      "color": "worshipper_14",
+      "world_track": [
+        [
+          0.0,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          0.5,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          1.0,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          1.5,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          2.0,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          2.5,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          3.0,
+          18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          3.5,
+          18.646,
+          -6.541,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_15": {
+      "kind": "person",
+      "color": "worshipper_15",
+      "world_track": [
+        [
+          0.0,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          0.5,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          1.0,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          1.5,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          2.0,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          2.5,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          3.0,
+          -18.646,
+          -6.541,
+          -0.08
+        ],
+        [
+          3.5,
+          -18.646,
+          -6.541,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_16": {
+      "kind": "person",
+      "color": "worshipper_16",
+      "world_track": [
+        [
+          0.0,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          0.5,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          1.0,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          1.5,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          2.0,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          2.5,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          3.0,
+          22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          3.5,
+          22.96,
+          -0.323,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_17": {
+      "kind": "person",
+      "color": "worshipper_17",
+      "world_track": [
+        [
+          0.0,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          0.5,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          1.0,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          1.5,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          2.0,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          2.5,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          3.0,
+          17.097,
+          -2.845,
+          -0.08
+        ],
+        [
+          3.5,
+          17.097,
+          -2.845,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_18": {
+      "kind": "person",
+      "color": "worshipper_18",
+      "world_track": [
+        [
+          0.0,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          0.5,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          1.0,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          1.5,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          2.0,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          2.5,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          3.0,
+          -12.302,
+          -7.239,
+          -0.08
+        ],
+        [
+          3.5,
+          -12.302,
+          -7.239,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_19": {
+      "kind": "person",
+      "color": "worshipper_19",
+      "world_track": [
+        [
+          0.0,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          0.5,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          1.0,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          1.5,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          2.0,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          2.5,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          3.0,
+          -9.471,
+          -8.857,
+          -0.08
+        ],
+        [
+          3.5,
+          -9.471,
+          -8.857,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_20": {
+      "kind": "person",
+      "color": "worshipper_20",
+      "world_track": [
+        [
+          0.0,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          0.5,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          1.0,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          1.5,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          2.0,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          2.5,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          3.0,
+          12.703,
+          -11.226,
+          -0.08
+        ],
+        [
+          3.5,
+          12.703,
+          -11.226,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_21": {
+      "kind": "person",
+      "color": "worshipper_21",
+      "world_track": [
+        [
+          0.0,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          0.5,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          1.0,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          1.5,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          2.0,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          2.5,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          3.0,
+          -22.96,
+          -0.323,
+          -0.08
+        ],
+        [
+          3.5,
+          -22.96,
+          -0.323,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_22": {
+      "kind": "person",
+      "color": "worshipper_22",
+      "world_track": [
+        [
+          0.0,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          0.5,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          1.0,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          1.5,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          2.0,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          2.5,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          3.0,
+          -5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          3.5,
+          -5.65,
+          -13.969,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_23": {
+      "kind": "person",
+      "color": "worshipper_23",
+      "world_track": [
+        [
+          0.0,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          0.5,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          1.0,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          1.5,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          2.0,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          2.5,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          3.0,
+          -21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          3.5,
+          -21.034,
+          -3.592,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_24": {
+      "kind": "person",
+      "color": "worshipper_24",
+      "world_track": [
+        [
+          0.0,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          0.5,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          1.0,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          1.5,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          2.0,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          2.5,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          3.0,
+          -15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          3.5,
+          -15.849,
+          -9.104,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_25": {
+      "kind": "person",
+      "color": "worshipper_25",
+      "world_track": [
+        [
+          0.0,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          0.5,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          1.0,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          1.5,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          2.0,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          2.5,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          3.0,
+          19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          3.5,
+          19.727,
+          -10.528,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_26": {
+      "kind": "person",
+      "color": "worshipper_26",
+      "world_track": [
+        [
+          0.0,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          0.5,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          1.0,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          1.5,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          2.0,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          2.5,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          3.0,
+          -9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          3.5,
+          -9.278,
+          -12.859,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_27": {
+      "kind": "person",
+      "color": "worshipper_27",
+      "world_track": [
+        [
+          0.0,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          0.5,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          1.0,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          1.5,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          2.0,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          2.5,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          3.0,
+          5.65,
+          -13.969,
+          -0.08
+        ],
+        [
+          3.5,
+          5.65,
+          -13.969,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_28": {
+      "kind": "person",
+      "color": "worshipper_28",
+      "world_track": [
+        [
+          0.0,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          0.5,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          1.0,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          1.5,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          2.0,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          2.5,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          3.0,
+          21.034,
+          -3.592,
+          -0.08
+        ],
+        [
+          3.5,
+          21.034,
+          -3.592,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_29": {
+      "kind": "person",
+      "color": "worshipper_29",
+      "world_track": [
+        [
+          0.0,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          0.5,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          1.0,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          1.5,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          2.0,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          2.5,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          3.0,
+          1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          3.5,
+          1.897,
+          -14.53,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_30": {
+      "kind": "person",
+      "color": "worshipper_30",
+      "world_track": [
+        [
+          0.0,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          0.5,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          1.0,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          1.5,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          2.0,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          2.5,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          3.0,
+          15.849,
+          -9.104,
+          -0.08
+        ],
+        [
+          3.5,
+          15.849,
+          -9.104,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_31": {
+      "kind": "person",
+      "color": "worshipper_31",
+      "world_track": [
+        [
+          0.0,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          0.5,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          1.0,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          1.5,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          2.0,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          2.5,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          3.0,
+          -1.897,
+          -14.53,
+          -0.08
+        ],
+        [
+          3.5,
+          -1.897,
+          -14.53,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_32": {
+      "kind": "person",
+      "color": "worshipper_32",
+      "world_track": [
+        [
+          0.0,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          0.5,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          1.0,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          1.5,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          2.0,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          2.5,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          3.0,
+          -19.727,
+          -10.528,
+          -0.08
+        ],
+        [
+          3.5,
+          -19.727,
+          -10.528,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_33": {
+      "kind": "person",
+      "color": "worshipper_33",
+      "world_track": [
+        [
+          0.0,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          0.5,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          1.0,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          1.5,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          2.0,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          2.5,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          3.0,
+          -22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          3.5,
+          -22.693,
+          -7.376,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_34": {
+      "kind": "person",
+      "color": "worshipper_34",
+      "world_track": [
+        [
+          0.0,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          0.5,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          1.0,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          1.5,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          2.0,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          2.5,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          3.0,
+          16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          3.5,
+          16.328,
+          -13.208,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_35": {
+      "kind": "person",
+      "color": "worshipper_35",
+      "world_track": [
+        [
+          0.0,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          0.5,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          1.0,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          1.5,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          2.0,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          2.5,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          3.0,
+          0.0,
+          -18.2,
+          -0.08
+        ],
+        [
+          3.5,
+          0.0,
+          -18.2,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_36": {
+      "kind": "person",
+      "color": "worshipper_36",
+      "world_track": [
+        [
+          0.0,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          0.5,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          1.0,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          1.5,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          2.0,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          2.5,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          3.0,
+          22.693,
+          -7.376,
+          -0.08
+        ],
+        [
+          3.5,
+          22.693,
+          -7.376,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_37": {
+      "kind": "person",
+      "color": "worshipper_37",
+      "world_track": [
+        [
+          0.0,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          0.5,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          1.0,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          1.5,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          2.0,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          2.5,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          3.0,
+          25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          3.5,
+          25.16,
+          -3.82,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_38": {
+      "kind": "person",
+      "color": "worshipper_38",
+      "world_track": [
+        [
+          0.0,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          0.5,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          1.0,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          1.5,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          2.0,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          2.5,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          3.0,
+          -12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          3.5,
+          -12.571,
+          -15.355,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_39": {
+      "kind": "person",
+      "color": "worshipper_39",
+      "world_track": [
+        [
+          0.0,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          0.5,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          1.0,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          1.5,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          2.0,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          2.5,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          3.0,
+          12.571,
+          -15.355,
+          -0.08
+        ],
+        [
+          3.5,
+          12.571,
+          -15.355,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_40": {
+      "kind": "person",
+      "color": "worshipper_40",
+      "world_track": [
+        [
+          0.0,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          0.5,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          1.0,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          1.5,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          2.0,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          2.5,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          3.0,
+          4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          3.5,
+          4.316,
+          -17.879,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_41": {
+      "kind": "person",
+      "color": "worshipper_41",
+      "world_track": [
+        [
+          0.0,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          0.5,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          1.0,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          1.5,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          2.0,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          2.5,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          3.0,
+          -27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          3.5,
+          -27.074,
+          0.061,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_42": {
+      "kind": "person",
+      "color": "worshipper_42",
+      "world_track": [
+        [
+          0.0,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          0.5,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          1.0,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          1.5,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          2.0,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          2.5,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          3.0,
+          9.278,
+          -12.859,
+          -0.08
+        ],
+        [
+          3.5,
+          9.278,
+          -12.859,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_43": {
+      "kind": "person",
+      "color": "worshipper_43",
+      "world_track": [
+        [
+          0.0,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          0.5,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          1.0,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          1.5,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          2.0,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          2.5,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          3.0,
+          -4.316,
+          -17.879,
+          -0.08
+        ],
+        [
+          3.5,
+          -4.316,
+          -17.879,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_44": {
+      "kind": "person",
+      "color": "worshipper_44",
+      "world_track": [
+        [
+          0.0,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          0.5,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          1.0,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          1.5,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          2.0,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          2.5,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          3.0,
+          27.074,
+          0.061,
+          -0.08
+        ],
+        [
+          3.5,
+          27.074,
+          0.061,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_45": {
+      "kind": "person",
+      "color": "worshipper_45",
+      "world_track": [
+        [
+          0.0,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          0.5,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          1.0,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          1.5,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          2.0,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          2.5,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          3.0,
+          -8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          3.5,
+          -8.537,
+          -16.924,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_46": {
+      "kind": "person",
+      "color": "worshipper_46",
+      "world_track": [
+        [
+          0.0,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          0.5,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          1.0,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          1.5,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          2.0,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          2.5,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          3.0,
+          -7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          3.5,
+          -7.239,
+          -20.991,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_47": {
+      "kind": "person",
+      "color": "worshipper_47",
+      "world_track": [
+        [
+          0.0,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          0.5,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          1.0,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          1.5,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          2.0,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          2.5,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          3.0,
+          -16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          3.5,
+          -16.276,
+          -17.477,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_48": {
+      "kind": "person",
+      "color": "worshipper_48",
+      "world_track": [
+        [
+          0.0,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          0.5,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          1.0,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          1.5,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          2.0,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          2.5,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          3.0,
+          23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          3.5,
+          23.891,
+          -11.474,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_49": {
+      "kind": "person",
+      "color": "worshipper_49",
+      "world_track": [
+        [
+          0.0,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          0.5,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          1.0,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          1.5,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          2.0,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          2.5,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          3.0,
+          16.276,
+          -17.477,
+          -0.08
+        ],
+        [
+          3.5,
+          16.276,
+          -17.477,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_50": {
+      "kind": "person",
+      "color": "worshipper_50",
+      "world_track": [
+        [
+          0.0,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          0.5,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          1.0,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          1.5,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          2.0,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          2.5,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          3.0,
+          -29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          3.5,
+          -29.417,
+          -3.507,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_51": {
+      "kind": "person",
+      "color": "worshipper_51",
+      "world_track": [
+        [
+          0.0,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          0.5,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          1.0,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          1.5,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          2.0,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          2.5,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          3.0,
+          -11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          3.5,
+          -11.888,
+          -19.57,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_52": {
+      "kind": "person",
+      "color": "worshipper_52",
+      "world_track": [
+        [
+          0.0,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          0.5,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          1.0,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          1.5,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          2.0,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          2.5,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          3.0,
+          -2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          3.5,
+          -2.431,
+          -21.71,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_53": {
+      "kind": "person",
+      "color": "worshipper_53",
+      "world_track": [
+        [
+          0.0,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          0.5,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          1.0,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          1.5,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          2.0,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          2.5,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          3.0,
+          -25.16,
+          -3.82,
+          -0.08
+        ],
+        [
+          3.5,
+          -25.16,
+          -3.82,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_54": {
+      "kind": "person",
+      "color": "worshipper_54",
+      "world_track": [
+        [
+          0.0,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          0.5,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          1.0,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          1.5,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          2.0,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          2.5,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          3.0,
+          -16.328,
+          -13.208,
+          -0.08
+        ],
+        [
+          3.5,
+          -16.328,
+          -13.208,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_55": {
+      "kind": "person",
+      "color": "worshipper_55",
+      "world_track": [
+        [
+          0.0,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          0.5,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          1.0,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          1.5,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          2.0,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          2.5,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          3.0,
+          8.537,
+          -16.924,
+          -0.08
+        ],
+        [
+          3.5,
+          8.537,
+          -16.924,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_56": {
+      "kind": "person",
+      "color": "worshipper_56",
+      "world_track": [
+        [
+          0.0,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          0.5,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          1.0,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          1.5,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          2.0,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          2.5,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          3.0,
+          -26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          3.5,
+          -26.95,
+          -7.696,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_57": {
+      "kind": "person",
+      "color": "worshipper_57",
+      "world_track": [
+        [
+          0.0,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          0.5,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          1.0,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          1.5,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          2.0,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          2.5,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          3.0,
+          29.417,
+          -3.507,
+          -0.08
+        ],
+        [
+          3.5,
+          29.417,
+          -3.507,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_58": {
+      "kind": "person",
+      "color": "worshipper_58",
+      "world_track": [
+        [
+          0.0,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          0.5,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          1.0,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          1.5,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          2.0,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          2.5,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          3.0,
+          -31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          3.5,
+          -31.239,
+          1.0,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_59": {
+      "kind": "person",
+      "color": "worshipper_59",
+      "world_track": [
+        [
+          0.0,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          0.5,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          1.0,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          1.5,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          2.0,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          2.5,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          3.0,
+          7.239,
+          -20.991,
+          -0.08
+        ],
+        [
+          3.5,
+          7.239,
+          -20.991,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_60": {
+      "kind": "person",
+      "color": "worshipper_60",
+      "world_track": [
+        [
+          0.0,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          0.5,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          1.0,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          1.5,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          2.0,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          2.5,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          3.0,
+          -20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          3.5,
+          -20.306,
+          -14.758,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_61": {
+      "kind": "person",
+      "color": "worshipper_61",
+      "world_track": [
+        [
+          0.0,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          0.5,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          1.0,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          1.5,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          2.0,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          2.5,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          3.0,
+          -23.891,
+          -11.474,
+          -0.08
+        ],
+        [
+          3.5,
+          -23.891,
+          -11.474,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_65": {
+      "kind": "person",
+      "color": "worshipper_65",
+      "world_track": [
+        [
+          0.0,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          0.5,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          1.0,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          1.5,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          2.0,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          2.5,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          3.0,
+          11.888,
+          -19.57,
+          -0.08
+        ],
+        [
+          3.5,
+          11.888,
+          -19.57,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_66": {
+      "kind": "person",
+      "color": "worshipper_66",
+      "world_track": [
+        [
+          0.0,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          0.5,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          1.0,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          1.5,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          2.0,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          2.5,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          3.0,
+          20.306,
+          -14.758,
+          -0.08
+        ],
+        [
+          3.5,
+          20.306,
+          -14.758,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_67": {
+      "kind": "person",
+      "color": "worshipper_67",
+      "world_track": [
+        [
+          0.0,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          0.5,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          1.0,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          1.5,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          2.0,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          2.5,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          3.0,
+          31.239,
+          1.0,
+          -0.08
+        ],
+        [
+          3.5,
+          31.239,
+          1.0,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_68": {
+      "kind": "person",
+      "color": "worshipper_68",
+      "world_track": [
+        [
+          0.0,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          0.5,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          1.0,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          1.5,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          2.0,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          2.5,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          3.0,
+          2.431,
+          -21.71,
+          -0.08
+        ],
+        [
+          3.5,
+          2.431,
+          -21.71,
+          -0.08
+        ]
+      ]
+    },
+    "worshipper_69": {
+      "kind": "person",
+      "color": "worshipper_69",
+      "world_track": [
+        [
+          0.0,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          0.5,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          1.0,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          1.5,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          2.0,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          2.5,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          3.0,
+          26.95,
+          -7.696,
+          -0.08
+        ],
+        [
+          3.5,
+          26.95,
+          -7.696,
+          -0.08
+        ]
+      ]
+    }
+  },
+  "warnings": [],
+  "facing_marker": [],
+  "facing_to_lens": {
+    "worshipper_1": [
+      [
+        0.0,
+        119,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        119,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        119,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        119,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        119,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        119,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        119,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        119,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_2": [
+      [
+        0.0,
+        108,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        108,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        108,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        108,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        108,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        108,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        108,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        108,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_3": [
+      [
+        0.0,
+        81,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        81,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        81,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        81,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        81,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        81,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        81,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        81,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_4": [
+      [
+        0.0,
+        67,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        67,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        67,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        67,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        67,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        67,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        67,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        67,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_5": [
+      [
+        0.0,
+        120,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        120,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        120,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        120,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        120,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        120,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        120,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        120,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_6": [
+      [
+        0.0,
+        98,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        98,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        98,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        98,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        98,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        98,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        98,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        98,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_7": [
+      [
+        0.0,
+        132,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        132,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        132,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        132,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        132,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        132,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        132,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        132,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_8": [
+      [
+        0.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        132,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_9": [
+      [
+        0.0,
+        146,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        146,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        146,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        146,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        146,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        146,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        146,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        146,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_10": [
+      [
+        0.0,
+        89,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        89,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        89,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        89,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        89,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        89,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        89,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        89,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_11": [
+      [
+        0.0,
+        147,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        147,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        147,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        147,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        147,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        147,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        147,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        147,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_12": [
+      [
+        0.0,
+        162,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        162,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        162,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        162,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        162,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        162,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        162,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        162,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_13": [
+      [
+        0.0,
+        170,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        170,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        170,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        170,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        170,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        170,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        170,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        170,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_14": [
+      [
+        0.0,
+        73,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        73,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        73,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        73,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        73,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        73,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        73,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        73,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_15": [
+      [
+        0.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        133,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_16": [
+      [
+        0.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        59,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_17": [
+      [
+        0.0,
+        74,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        74,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        74,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        74,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        74,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        74,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        74,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        74,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_18": [
+      [
+        0.0,
+        163,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        163,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        163,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        163,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        163,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        163,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        163,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        163,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_19": [
+      [
+        0.0,
+        180,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        180,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        180,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        180,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        180,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        180,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        180,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        180,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_20": [
+      [
+        0.0,
+        88,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        88,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        88,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        88,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        88,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        88,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        88,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        88,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_21": [
+      [
+        0.0,
+        107,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        107,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        107,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        107,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        107,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        107,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        107,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        107,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_22": [
+      [
+        0.0,
+        149,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        149,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        149,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        149,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        149,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        149,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        149,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        149,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_23": [
+      [
+        0.0,
+        119,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        119,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        119,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        119,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        119,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        119,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        119,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        119,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_24": [
+      [
+        0.0,
+        150,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        150,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        150,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        150,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        150,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        150,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        150,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        150,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_25": [
+      [
+        0.0,
+        71,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        71,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        71,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        71,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        71,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        71,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        71,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        71,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_26": [
+      [
+        0.0,
+        169,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        169,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        169,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        169,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        169,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        169,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        169,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        169,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_27": [
+      [
+        0.0,
+        106,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        106,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        106,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        106,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        106,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        106,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        106,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        106,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_28": [
+      [
+        0.0,
+        66,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        66,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        66,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        66,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        66,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        66,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        66,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        66,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_29": [
+      [
+        0.0,
+        118,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        118,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        118,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        118,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        118,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        118,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        118,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        118,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_30": [
+      [
+        0.0,
+        80,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        80,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        80,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        80,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        80,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        80,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        80,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        80,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_31": [
+      [
+        0.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        132,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_32": [
+      [
+        0.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        133,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        133,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        133,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_33": [
+      [
+        0.0,
+        117,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        117,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        117,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        117,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        117,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        117,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        117,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        117,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_34": [
+      [
+        0.0,
+        78,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        78,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        78,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        78,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        78,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        78,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        78,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        78,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_35": [
+      [
+        0.0,
+        116,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        116,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        116,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        116,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        116,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        116,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        116,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        116,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_36": [
+      [
+        0.0,
+        65,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        65,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        65,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        65,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        65,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        65,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        65,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        65,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_37": [
+      [
+        0.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        59,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        59,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        59,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_38": [
+      [
+        0.0,
+        179,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        179,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        179,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        179,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        179,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        179,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        179,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        179,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_39": [
+      [
+        0.0,
+        86,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        86,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        86,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        86,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        86,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        86,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        86,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        86,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_40": [
+      [
+        0.0,
+        104,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        104,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        104,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        104,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        104,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        104,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        104,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        104,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_41": [
+      [
+        0.0,
+        95,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        95,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        95,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        95,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        95,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        95,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        95,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        95,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_42": [
+      [
+        0.0,
+        96,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        96,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        96,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        96,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        96,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        96,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        96,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        96,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_43": [
+      [
+        0.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        132,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_44": [
+      [
+        0.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        53,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_45": [
+      [
+        0.0,
+        153,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        153,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        153,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        153,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        153,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        153,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        153,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        153,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_46": [
+      [
+        0.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        132,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        132,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_47": [
+      [
+        0.0,
+        163,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        163,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        163,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        163,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        163,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        163,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        163,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        163,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_48": [
+      [
+        0.0,
+        64,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        64,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        64,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        64,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        64,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        64,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        64,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        64,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_49": [
+      [
+        0.0,
+        76,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        76,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        76,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        76,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        76,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        76,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        76,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        76,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_50": [
+      [
+        0.0,
+        92,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        92,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        92,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        92,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        92,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        92,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        92,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        92,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_51": [
+      [
+        0.0,
+        161,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        161,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        161,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        161,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        161,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        161,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        161,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        161,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_52": [
+      [
+        0.0,
+        114,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        114,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        114,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        114,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        114,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        114,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        114,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        114,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_53": [
+      [
+        0.0,
+        105,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        105,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        105,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        105,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        105,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        105,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        105,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        105,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_54": [
+      [
+        0.0,
+        155,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        155,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        155,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        155,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        155,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        155,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        155,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        155,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_55": [
+      [
+        0.0,
+        94,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        94,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        94,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        94,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        94,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        94,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        94,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        94,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_56": [
+      [
+        0.0,
+        102,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        102,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        102,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        102,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        102,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        102,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        102,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        102,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_57": [
+      [
+        0.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        53,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        53,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        53,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_58": [
+      [
+        0.0,
+        84,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        84,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        84,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        84,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        84,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        84,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        84,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        84,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_59": [
+      [
+        0.0,
+        91,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        91,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        91,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        91,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        91,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        91,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        91,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        91,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_60": [
+      [
+        0.0,
+        134,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        134,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        134,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        134,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        134,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        134,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        134,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        134,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_61": [
+      [
+        0.0,
+        114,
+        "오른쪽"
+      ],
+      [
+        0.5,
+        114,
+        "오른쪽"
+      ],
+      [
+        1.0,
+        114,
+        "오른쪽"
+      ],
+      [
+        1.5,
+        114,
+        "오른쪽"
+      ],
+      [
+        2.0,
+        114,
+        "오른쪽"
+      ],
+      [
+        2.5,
+        114,
+        "오른쪽"
+      ],
+      [
+        3.0,
+        114,
+        "오른쪽"
+      ],
+      [
+        3.5,
+        114,
+        "오른쪽"
+      ]
+    ],
+    "worshipper_65": [
+      [
+        0.0,
+        83,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        83,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        83,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        83,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        83,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        83,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        83,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        83,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_66": [
+      [
+        0.0,
+        70,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        70,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        70,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        70,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        70,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        70,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        70,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        70,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_67": [
+      [
+        0.0,
+        48,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        48,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        48,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        48,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        48,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        48,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        48,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        48,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_68": [
+      [
+        0.0,
+        101,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        101,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        101,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        101,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        101,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        101,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        101,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        101,
+        "왼쪽"
+      ]
+    ],
+    "worshipper_69": [
+      [
+        0.0,
+        58,
+        "왼쪽"
+      ],
+      [
+        0.5,
+        58,
+        "왼쪽"
+      ],
+      [
+        1.0,
+        58,
+        "왼쪽"
+      ],
+      [
+        1.5,
+        58,
+        "왼쪽"
+      ],
+      [
+        2.0,
+        58,
+        "왼쪽"
+      ],
+      [
+        2.5,
+        58,
+        "왼쪽"
+      ],
+      [
+        3.0,
+        58,
+        "왼쪽"
+      ],
+      [
+        3.5,
+        58,
+        "왼쪽"
+      ]
+    ]
+  },
+  "engine": "BLENDER_WORKBENCH",
+  "frames": 96
+}

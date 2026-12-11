@@ -1,0 +1,21 @@
+{
+  "frames": 97,
+  "dummy_leak": [],
+  "sparkle": [],
+  "edges": {
+    "top": [],
+    "bottom": [],
+    "left": [
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "right": [
+      [
+        0.0,
+        4.0
+      ]
+    ]
+  }
+}

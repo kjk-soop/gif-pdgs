@@ -1,0 +1,26 @@
+{
+  "prompt": "[Motion] Shot 1: the row of figures nearest the 84 statue slowly raises both arms in a banzai cheer, bows deeply until lying prostrate on the ground, then rises back to standing and lowers the arms. Shot 2: each following row repeats the same bow a moment later, so the bow rolls through the rows toward the camera as one smooth continuous wave; all figures in a row move together. Throughout, the whole 84 shape blazes with light, its glow gently pulsing and wavering.",
+  "prompt_suffix": "[Character] Simple small pure white deformed figures with big round heads and plain rounded white hands. The giant 84 statue is deep rich saturated gold and glows from its entire body: the whole 84 shape is a huge self-luminous light source, brightly lit from edge to edge, with strong golden light spilling out around its silhouette. The stone pedestal has carved reliefs on its front face and nothing standing on top besides the 84. [Constraints] Flat 2D cartoon style; the sky and the entire ground are one flat uniform bright chroma-key green (#00FF00) with no gradient, no ground texture and no cast shadows. Keep the number of figures constant, subtitle-free, no watermark.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "reference_video": "previz",
+    "previz_prefix": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the purple blocks are small deformed white humanoid cartoon characters with round heads, the darker purple balls beside each one are their hands and are pure white like the bodies, the magenta blocks form the giant golden numeral 84 statue, the grey blocks are its stone pedestal and steps, and the grey floor is the ground, which is rendered as flat chroma-key green. Follow the positions, camera and timing of [Video 1] exactly; no purple, magenta or grey blocks appear in the result.",
+    "keyframe": null,
+    "last_frame": null,
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": true,
+    "return_last_frame": null,
+    "callback_url": null,
+    "loop": true
+  },
+  "note": "84_worship v6: white hands (dark purple balls declared as hands in colour key), round heads, whole 84 body self-luminous, flat green, camera_fixed/loop via params."
+}
