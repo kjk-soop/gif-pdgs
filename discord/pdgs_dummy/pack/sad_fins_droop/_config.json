@@ -24,9 +24,6 @@
   ],
   "playback_speed": 1.5,
   "last_frame_hold_frames": 15,
-  "ic_pack_frames": 60,
-  "ic_frame_ms": 71,
-  "tc_frame_ms": 71,
   "max_total_ms": 5000,
   "keep_aspect": false,
   "hstack": 1

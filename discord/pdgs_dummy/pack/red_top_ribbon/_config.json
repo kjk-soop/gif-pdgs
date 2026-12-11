@@ -22,9 +22,6 @@
       "max_bytes": 8000000
     }
   ],
-  "ic_pack_frames": 46,
-  "ic_frame_ms": 62,
-  "tc_frame_ms": 62,
   "last_frame_hold_frames": 0,
   "playback_speed": 0.8,
   "max_total_ms": 5000,
