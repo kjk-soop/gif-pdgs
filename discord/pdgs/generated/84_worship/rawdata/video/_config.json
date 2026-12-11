@@ -1,11 +1,11 @@
 {
-  "prompt": "[Motion] Shot 1: the row of figures nearest the 84 statue slowly raises both arms in a banzai cheer, bows deeply until lying prostrate on the ground, then rises back to standing and lowers the arms. Shot 2: each following row repeats the same bow a moment later, so the bow rolls through the rows toward the camera as one smooth continuous wave; all figures in a row move together. Throughout, the whole 84 shape blazes with light, its glow gently pulsing and wavering.",
-  "prompt_suffix": "[Character] Simple small pure white deformed figures with big round heads and plain rounded white hands. The giant 84 statue is deep rich saturated gold and glows from its entire body: the whole 84 shape is a huge self-luminous light source, brightly lit from edge to edge, with strong golden light spilling out around its silhouette. The stone pedestal has carved reliefs on its front face and nothing standing on top besides the 84. [Constraints] Flat 2D cartoon style; the sky and the entire ground are one flat uniform bright chroma-key green (#00FF00) with no gradient, no ground texture and no cast shadows. Keep the number of figures constant, subtitle-free, no watermark.",
+  "prompt": "[Motion] Shot 1: the row of figures nearest the 84 statue kneels down and bows in worship with both arms stretched up overhead in a banzai pose, keeping the arms raised the whole time: they bow forward until the outstretched arms and head touch the ground, then rise back up with the arms still raised high. Shot 2: each following row does the same banzai bow a moment later, so the worship rolls through the rows toward the camera as one smooth continuous wave; all figures in a row move together. Throughout, strong golden light radiates from the whole 84 shape into the space behind it, gently pulsing.",
+  "prompt_suffix": "[Character] Simple pure white figures with round heads and plain rounded hands, flat 2D cartoon style. The giant 84 statue is deep rich gold and self-luminous, its whole shape glowing; the stone pedestal has carved reliefs on its front face and nothing standing on top besides the 84. [Constraints] The ground is a stone tile floor with a regular square grid of joints; the background is deep outer space with stars and a nebula lit by the 84's glow. Keep the number of figures constant, subtitle-free, no watermark.",
   "api_parameter": {
     "platform": "byteplus",
     "model": "dreamina-seedance-2-0-mini-260615",
     "reference_video": "previz",
-    "previz_prefix": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the purple blocks are small deformed white humanoid cartoon characters with round heads, the darker purple balls beside each one are their hands and are pure white like the bodies, the magenta blocks form the giant golden numeral 84 statue, the grey blocks are its stone pedestal and steps, and the grey floor is the ground, which is rendered as flat chroma-key green. Follow the positions, camera and timing of [Video 1] exactly; no purple, magenta or grey blocks appear in the result.",
+    "previz_prefix": "[Video 1] is only a rough guide for where things stand and when each row moves; do not copy its shapes, proportions or flat look. Colour key: the pale cyan blocks mark where small white characters stand, the magenta blocks mark the giant golden numeral 84 statue, the grey blocks mark its stone pedestal, the grey floor marks the stone ground. Draw every character, the 84 and the pedestal in their own natural shapes as described below; none of the blocks appear in the result.",
     "keyframe": null,
     "last_frame": null,
     "fps": 24,
@@ -20,7 +20,8 @@
     "camera_fixed": true,
     "return_last_frame": null,
     "callback_url": null,
-    "loop": true
+    "loop": true,
+    "repeat": 2
   },
-  "note": "84_worship v6: white hands (dark purple balls declared as hands in colour key), round heads, whole 84 body self-luminous, flat green, camera_fixed/loop via params."
+  "note": "84_worship v9: looser previz prefix (rough layout/timing only, no shape copying), banzai-bow motion with arms raised throughout, 6s x2 repeat."
 }

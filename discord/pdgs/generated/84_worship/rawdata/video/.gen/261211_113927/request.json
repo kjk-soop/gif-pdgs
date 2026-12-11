@@ -1,0 +1,28 @@
+{
+  "prompt": "[Motion] Shot 1: the row of figures nearest the 84 statue slowly raises both arms in a banzai cheer, kneels down on both knees, bows deeply until lying prostrate with the head to the ground, then rises back to standing and lowers the arms. Shot 2: each following row repeats the same kneeling bow a moment later, so the bow rolls through the rows toward the camera as one smooth continuous wave; all figures in a row move together. Throughout, strong golden light radiates from the whole 84 shape into the space behind it, gently pulsing.",
+  "prompt_suffix": "[Character] Simple pure white figures with round heads and plain rounded hands, flat 2D cartoon style. The giant 84 statue is deep rich gold and self-luminous, its whole shape glowing; the stone pedestal has carved reliefs on its front face and nothing standing on top besides the 84. [Constraints] The ground is a stone tile floor with a regular square grid of joints; the background is deep outer space with stars and a nebula lit by the 84's glow. Keep the number of figures constant, subtitle-free, no watermark.",
+  "prompt_sent": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the pale cyan blocks are small deformed pure white humanoid characters, and the pale cyan balls beside each one are their hands, also pure white; the magenta blocks form the giant golden numeral 84 statue; the grey blocks are its stone pedestal and steps; the grey floor is the stone tile ground. Follow the positions, camera and timing of [Video 1] exactly; no cyan, magenta or flat grey blocks appear in the result. [Motion] Fixed shot, the camera does not move. Shot 1: the row of figures nearest the 84 statue slowly raises both arms in a banzai cheer, kneels down on both knees, bows deeply until lying prostrate with the head to the ground, then rises back to standing and lowers the arms. Shot 2: each following row repeats the same kneeling bow a moment later, so the bow rolls through the rows toward the camera as one smooth continuous wave; all figures in a row move together. Throughout, strong golden light radiates from the whole 84 shape into the space behind it, gently pulsing. The last frame returns to exactly the same poses as the first frame so the clip loops seamlessly. [Character] Simple pure white figures with round heads and plain rounded hands, flat 2D cartoon style. The giant 84 statue is deep rich gold and self-luminous, its whole shape glowing; the stone pedestal has carved reliefs on its front face and nothing standing on top besides the 84. [Constraints] The ground is a stone tile floor with a regular square grid of joints; the background is deep outer space with stars and a nebula lit by the 84's glow. Keep the number of figures constant, subtitle-free, no watermark.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "reference_video": "previz",
+    "previz_prefix": "[Video 1] is a layout, camera and timing guide only; nothing visual from it carries over. Colour key: the pale cyan blocks are small deformed pure white humanoid characters, and the pale cyan balls beside each one are their hands, also pure white; the magenta blocks form the giant golden numeral 84 statue; the grey blocks are its stone pedestal and steps; the grey floor is the stone tile ground. Follow the positions, camera and timing of [Video 1] exactly; no cyan, magenta or flat grey blocks appear in the result.",
+    "keyframe": null,
+    "last_frame": null,
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "loop": true
+  },
+  "note": "84_worship v7: no background removal. Stone tile floor, outer-space background lit by the 84, kneeling bow, previz characters pale cyan with flat hands.",
+  "created_at": "2026-12-11T11:39:27"
+}

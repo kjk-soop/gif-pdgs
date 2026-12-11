@@ -1,10 +1,1 @@
-{
-  "chroma_key_seed": [93, 130, 77],
-  "chain_merge_edge_delta_e": 6.0,
-  "chain_merge_total_delta_e": 60.0,
-  "border_only_background": true,
-  "median_filter_passes": [3, 3],
-  "alpha_matte_bleed_px": 3,
-  "input_dir": "frame",
-  "note": "sage chroma-green sky+ground (~93,130,77) with soft cast shadows darker green; first pass, tune by checking the cutout."
-}
+{"passthrough": true, "note": "no background removal (stone floor + space background kept)"}
