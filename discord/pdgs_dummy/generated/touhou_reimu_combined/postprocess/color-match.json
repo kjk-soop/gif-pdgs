@@ -1,0 +1,9 @@
+{
+  "segments": [
+    {
+      "from": 102,
+      "reference_frame": 101
+    }
+  ],
+  "note": "seam of the two joined clips: frame 101->102 foreground jumps dE 5.8; match 102-193 to frame 101"
+}
