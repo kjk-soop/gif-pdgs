@@ -32,36 +32,20 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값입니다.
 
-## 320 미리보기 (ic / tc)
+## 320 미리보기
 
-클릭하면 해당 팩킹 폴더로 이동합니다.
+포즈마다 320 ic를 대표 이미지로 보여 주고, ic가 없으면 320 tc를 보여 줍니다. 클릭하면 해당 팩킹 폴더로 이동합니다.
 
 ## discord/pdgs
 
-| pose | ic | tc |
+|   |   |   |
 |---|---|---|
-| [mask_reveal](discord/pdgs/pack/mask_reveal) | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal mask_reveal_001-121_50_0.077_320_ic.webp"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_60_0.104_320_tc.webp" width="160" alt="mask_reveal mask_reveal_001-121_60_0.104_320_tc.webp"></a> |
+| <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |   |
 
 ## discord/pdgs_dummy
 
-| pose | ic | tc |
+|   |   |   |
 |---|---|---|
-| [arms_crossed_disgust](discord/pdgs_dummy/pack/arms_crossed_disgust) | <a href="discord/pdgs_dummy/pack/arms_crossed_disgust"><img src="discord/pdgs_dummy/pack/arms_crossed_disgust/arms_crossed_disgust_084-114_31_0.052_320_ic.webp" width="160" alt="arms_crossed_disgust arms_crossed_disgust_084-114_31_0.052_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/arms_crossed_disgust"><img src="discord/pdgs_dummy/pack/arms_crossed_disgust/arms_crossed_disgust_084-114_31_0.052_320_tc.webp" width="160" alt="arms_crossed_disgust arms_crossed_disgust_084-114_31_0.052_320_tc.webp"></a> |
-| [bottle_drink](discord/pdgs_dummy/pack/bottle_drink) | <a href="discord/pdgs_dummy/pack/bottle_drink"><img src="discord/pdgs_dummy/pack/bottle_drink/bottle_drink_003-097_77_0.064_320_ic.webp" width="160" alt="bottle_drink bottle_drink_003-097_77_0.064_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/bottle_drink"><img src="discord/pdgs_dummy/pack/bottle_drink/bottle_drink_003-097_95_0.052_320_tc.webp" width="160" alt="bottle_drink bottle_drink_003-097_95_0.052_320_tc.webp"></a> |
-| [helltaker_dance](discord/pdgs_dummy/pack/helltaker_dance) | <a href="discord/pdgs_dummy/pack/helltaker_dance"><img src="discord/pdgs_dummy/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="160" alt="helltaker_dance helltaker_dance_049-092_12_0.067_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/helltaker_dance"><img src="discord/pdgs_dummy/pack/helltaker_dance/helltaker_dance_049-092_44_0.018_320_tc.webp" width="160" alt="helltaker_dance helltaker_dance_049-092_44_0.018_320_tc.webp"></a> |
-| [pajama_goodnight](discord/pdgs_dummy/pack/pajama_goodnight) | <a href="discord/pdgs_dummy/pack/pajama_goodnight"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_73_0.067_320_ic.webp" width="160" alt="pajama_goodnight pajama_goodnight_003-097_73_0.067_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/pajama_goodnight"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_95_0.052_320_tc.webp" width="160" alt="pajama_goodnight pajama_goodnight_003-097_95_0.052_320_tc.webp"></a> |
-| [point_laugh](discord/pdgs_dummy/pack/point_laugh) | <a href="discord/pdgs_dummy/pack/point_laugh"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_ic.webp" width="160" alt="point_laugh point_laugh_050-097_48_0.052_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/point_laugh"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_tc.webp" width="160" alt="point_laugh point_laugh_050-097_48_0.052_320_tc.webp"></a> |
-| [popcorn_sunglasses](discord/pdgs_dummy/pack/popcorn_sunglasses) | <a href="discord/pdgs_dummy/pack/popcorn_sunglasses"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_ic.webp" width="160" alt="popcorn_sunglasses popcorn_sunglasses_021-079_59_0.052_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/popcorn_sunglasses"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_tc.webp" width="160" alt="popcorn_sunglasses popcorn_sunglasses_021-079_59_0.052_320_tc.webp"></a> |
-| [red_top_ribbon](discord/pdgs_dummy/pack/red_top_ribbon) | <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon red_top_ribbon_003-046_44_0.064_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_tc.webp" width="160" alt="red_top_ribbon red_top_ribbon_003-046_44_0.064_320_tc.webp"></a> |
-| [sad_fins_droop](discord/pdgs_dummy/pack/sad_fins_droop) | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop sad_fins_droop_015-097_60_0.038_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.048_320_tc.webp" width="160" alt="sad_fins_droop sad_fins_droop_015-097_60_0.048_320_tc.webp"></a> |
-| [touhou_reimu_combined](discord/pdgs_dummy/pack/touhou_reimu_combined) | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.024_320_ic.webp" width="160" alt="touhou_reimu_combined touhou_reimu_combined_015-193_179_0.024_320_ic.webp"></a> | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_001-193_193_0.026_320_tc.webp" width="160" alt="touhou_reimu_combined touhou_reimu_combined_001-193_193_0.026_320_tc.webp"></a> |
-
-## hd_size/pdgs
-
-| pose | ic | tc |
-|---|---|---|
-| [op01_wide_room](hd_size/pdgs/pack/op01_wide_room) | - | - |
-| [op02_closeup_focus](hd_size/pdgs/pack/op02_closeup_focus) | - | - |
-| [op03_lowangle_hero](hd_size/pdgs/pack/op03_lowangle_hero) | - | - |
-| [op04_arcade_shooter](hd_size/pdgs/pack/op04_arcade_shooter) | - | - |
-| [op06_motorcycle_ride](hd_size/pdgs/pack/op06_motorcycle_ride) | - | - |
+| <a href="discord/pdgs_dummy/pack/arms_crossed_disgust"><img src="discord/pdgs_dummy/pack/arms_crossed_disgust/arms_crossed_disgust_084-114_31_0.052_320_ic.webp" width="160" alt="arms_crossed_disgust"></a> | <a href="discord/pdgs_dummy/pack/bottle_drink"><img src="discord/pdgs_dummy/pack/bottle_drink/bottle_drink_003-097_77_0.064_320_ic.webp" width="160" alt="bottle_drink"></a> | <a href="discord/pdgs_dummy/pack/helltaker_dance"><img src="discord/pdgs_dummy/pack/helltaker_dance/helltaker_dance_049-092_12_0.067_320_ic.webp" width="160" alt="helltaker_dance"></a> |
+| <a href="discord/pdgs_dummy/pack/pajama_goodnight"><img src="discord/pdgs_dummy/pack/pajama_goodnight/pajama_goodnight_003-097_73_0.067_320_ic.webp" width="160" alt="pajama_goodnight"></a> | <a href="discord/pdgs_dummy/pack/point_laugh"><img src="discord/pdgs_dummy/pack/point_laugh/point_laugh_050-097_48_0.052_320_ic.webp" width="160" alt="point_laugh"></a> | <a href="discord/pdgs_dummy/pack/popcorn_sunglasses"><img src="discord/pdgs_dummy/pack/popcorn_sunglasses/popcorn_sunglasses_021-079_59_0.052_320_ic.webp" width="160" alt="popcorn_sunglasses"></a> |
+| <a href="discord/pdgs_dummy/pack/red_top_ribbon"><img src="discord/pdgs_dummy/pack/red_top_ribbon/red_top_ribbon_003-046_44_0.064_320_ic.webp" width="160" alt="red_top_ribbon"></a> | <a href="discord/pdgs_dummy/pack/sad_fins_droop"><img src="discord/pdgs_dummy/pack/sad_fins_droop/sad_fins_droop_015-097_60_0.038_320_ic.webp" width="160" alt="sad_fins_droop"></a> | <a href="discord/pdgs_dummy/pack/touhou_reimu_combined"><img src="discord/pdgs_dummy/pack/touhou_reimu_combined/touhou_reimu_combined_015-193_179_0.024_320_ic.webp" width="160" alt="touhou_reimu_combined"></a> |
