@@ -36,7 +36,7 @@
 
 |   |   |   |
 |---|---|---|
-| <a href="discord/pdgs/pack/84_worship"><img src="discord/pdgs/pack/84_worship/84_worship_004-079_60_0.065_320_ic.webp" width="160" alt="84_worship"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
+| <a href="discord/pdgs/pack/84_worship"><img src="discord/pdgs/pack/84_worship/84_worship_001-058_154_0.032_320_ic.webp" width="160" alt="84_worship"></a> | <a href="discord/pdgs/pack/mask_reveal"><img src="discord/pdgs/pack/mask_reveal/mask_reveal_001-121_50_0.077_320_ic.webp" width="160" alt="mask_reveal"></a> |   |
 
 ## discord/pdgs_dummy
 
