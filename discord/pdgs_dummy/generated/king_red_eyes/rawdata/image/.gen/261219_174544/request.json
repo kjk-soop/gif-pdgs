@@ -1,0 +1,20 @@
+{
+  "prompt": "Same close-up framing as the reference, head filling the frame. Small plain golden crown worn on the picture's left side of the hair, tilted strongly inward at about 35 degrees. Red cape with white fur collar over a dark tunic, narrow shoulders. Face exactly as in the reference: two tiny round dots as small as in the reference, only colored red, no glow, the right one higher with a short eyebrow line just above it, the left one lower with no eyebrow; mouth a short closed dash. At the bottom right a thin black line arm holds a large scepter taller than half the head, topped by a big clearly visible solid-gold wasp (head, wings, striped body) about as big as the green ear-fin, wrapped around a gold orb, with a small crown on the wasp. Flat cartoon style, same hair and green ear-fins, solid cyan #00FFFF background.",
+  "prompt_suffix": "",
+  "prompt_sent": "Same close-up framing as the reference, head filling the frame. Small plain golden crown worn on the picture's left side of the hair, tilted strongly inward at about 35 degrees. Red cape with white fur collar over a dark tunic, narrow shoulders. Face exactly as in the reference: two tiny round dots as small as in the reference, only colored red, no glow, the right one higher with a short eyebrow line just above it, the left one lower with no eyebrow; mouth a short closed dash. At the bottom right a thin black line arm holds a large scepter taller than half the head, topped by a big clearly visible solid-gold wasp (head, wings, striped body) about as big as the green ear-fin, wrapped around a gold orb, with a small crown on the wasp. Flat cartoon style, same hair and green ear-fins, solid cyan #00FFFF background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "King variant keyframe (crown, cape, wasp scepter) for a later video. Rebuilt after the original folder was deleted.",
+  "created_at": "2026-12-19T17:45:44"
+}

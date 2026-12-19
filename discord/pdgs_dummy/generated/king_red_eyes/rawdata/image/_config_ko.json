@@ -1,0 +1,19 @@
+{
+  "prompt": "참조와 같은 클로즈업, 머리가 프레임을 채움. 작은 민무늬 금관을 그림 왼쪽 머리카락 위에 약 35도로 크게 안쪽으로 기울여 쓴다. 흰 털 깃의 붉은 망토와 어두운 튜닉, 좁은 어깨. 얼굴은 참조와 정확히 같다: 참조만큼 아주 작은 동그란 점 두 개를 빛 없이 붉은색으로만 바꾸고, 오른쪽 점이 더 높고 그 바로 위에 짧은 눈썹 선이 있으며, 왼쪽 점은 더 낮고 눈썹이 없다. 입은 짧게 닫힌 선. 오른쪽 아래에서 얇은 검은 선 팔이 머리 절반보다 큰 큼직한 왕홀을 든다. 왕홀 위에는 금구슬을 감싼 순금 말벌(머리·날개·줄무늬 몸통)이 초록 귀지느러미만큼 크고 뚜렷이 보이며, 말벌 위에 작은 왕관이 있다. 플랫 카툰 스타일, 같은 머리와 초록 귀지느러미, 단색 시안 #00FFFF 배경.",
+  "reference_image_note": "bottle_drink keyframe (same pdgs_dummy character, cyan background) used as the design reference",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-pdgs/discord/pdgs_dummy/generated/bottle_drink/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "King variant keyframe (crown, cape, wasp scepter) for a later video. Rebuilt after the original folder was deleted."
+}

@@ -1,0 +1,7 @@
+{
+  "base": "king_red_eyes",
+  "overlays": [
+    {"frame_dir": "../assets/eye_glow/.frame", "fps": 24, "center": [0.384, 0.584], "scale": 0.33, "loop": true},
+    {"frame_dir": "../assets/eye_glow/.frame", "fps": 24, "center": [0.744, 0.481], "scale": 0.33, "loop": true}
+  ]
+}

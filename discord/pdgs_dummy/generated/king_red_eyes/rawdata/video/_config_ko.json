@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Do not change the character's design. Same proportions, no color shift or body distortion. Colors stay exactly as bright as the first frame.",
+  "character_description": "Same design as the first frame: ivory face, olive-green hair, green webbed ear-fins, small tilted gold crown, red cape with white fur collar, the eyes are two small dots with one higher and one lower, only the left eyebrow, mouth a short closed dash that stays closed.",
+  "note": "Keyframe is a 320px frame (fin/tc/050.png of king_red_eyes_glow) with fire background and glowing eyes already in place. Rebuilt after the original folder was deleted; prompt follows the earlier 164756 version.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] 클로즈업, 카메라 고정. 배경은 주황색·붉은색 불꽃이 영상 내내 캐릭터 뒤에서 일렁이며 흔들리고, 작은 점 눈 두 개는 부드럽고 은은한 붉은 빛을 일정하게 유지한다. 눈은 작은 둥근 점 그대로이고 은은하게 빛날 뿐, 빔·광선·별모양 반짝임은 없다. 아주 약한 산들바람에 머리카락 끝과 붉은 망토 자락이 몇 픽셀만큼 느리고 잔잔하게 앞뒤로 한들거린다. 휘날리거나 위로 솟거나 옆으로 흩날리지 않으며 머리와 몸은 가만히 있다. 캐릭터의 얼굴, 머리 색, 색감은 밝고 그대로 유지되며 가장자리에만 은은한 따뜻한 불빛이 비친다. 왕관은 기울어진 채 머리 위에 있고 얇은 검은 선 팔은 벌 왕홀을 계속 들고 있으며 금빛 말벌이 뚜렷이 보인다.",
+  "prompt_suffix": "[Character] 첫 프레임과 같은 디자인: 상아색 얼굴, 올리브그린 머리, 초록 물갈퀴 귀지느러미, 작게 기울어진 금관, 흰 털 깃의 붉은 망토, 눈은 높낮이가 다른 작은 점 두 개, 왼쪽 눈썹만 있음, 입은 짧게 닫힌 선으로 계속 닫혀 있음. [Constraints] 캐릭터 한 명만, 자막 없음, 로고 없음. 얼굴과 머리 모양은 변형 없이 안정적으로 유지.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 5,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/gif-pdgs/discord/pdgs_dummy/generated/king_red_eyes/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}
